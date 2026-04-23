@@ -1,0 +1,2050 @@
+{
+  "meta": {
+    "dataset": "hotpot_100.json",
+    "mode": "mock",
+    "num_records": 200,
+    "agents": [
+      "react",
+      "reflexion"
+    ]
+  },
+  "summary": {
+    "react": {
+      "count": 100,
+      "em": 1.0,
+      "avg_attempts": 1,
+      "avg_token_estimate": 84,
+      "avg_latency_ms": 240
+    },
+    "reflexion": {
+      "count": 100,
+      "em": 1.0,
+      "avg_attempts": 1,
+      "avg_token_estimate": 84,
+      "avg_latency_ms": 240
+    },
+    "delta_reflexion_minus_react": {
+      "em_abs": 0.0,
+      "attempts_abs": 0,
+      "tokens_abs": 0,
+      "latency_abs": 0
+    }
+  },
+  "failure_modes": {
+    "react": {
+      "none": 100
+    },
+    "reflexion": {
+      "none": 100
+    }
+  },
+  "examples": [
+    {
+      "qid": "hp1_0_8_16_24_32_40_48_56_64_72_80_88_96",
+      "agent_type": "react",
+      "gold_answer": "Oxford University",
+      "predicted_answer": "{\"score\": 1, \"reason\": \"mock\", \"failure_reason\": \"mock\", \"lesson\": \"mock\", \"next_strategy\": \"mock\"}",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp2_1_9_17_25_33_41_49_57_65_73_81_89_97",
+      "agent_type": "react",
+      "gold_answer": "River Thames",
+      "predicted_answer": "{\"score\": 1, \"reason\": \"mock\", \"failure_reason\": \"mock\", \"lesson\": \"mock\", \"next_strategy\": \"mock\"}",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp3_2_10_18_26_34_42_50_58_66_74_82_90_98",
+      "agent_type": "react",
+      "gold_answer": "violin",
+      "predicted_answer": "{\"score\": 1, \"reason\": \"mock\", \"failure_reason\": \"mock\", \"lesson\": \"mock\", \"next_strategy\": \"mock\"}",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp4_3_11_19_27_35_43_51_59_67_75_83_91_99",
+      "agent_type": "react",
+      "gold_answer": "Pacific Ocean",
+      "predicted_answer": "{\"score\": 1, \"reason\": \"mock\", \"failure_reason\": \"mock\", \"lesson\": \"mock\", \"next_strategy\": \"mock\"}",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp5_4_12_20_28_36_44_52_60_68_76_84_92",
+      "agent_type": "react",
+      "gold_answer": "mathematics",
+      "predicted_answer": "{\"score\": 1, \"reason\": \"mock\", \"failure_reason\": \"mock\", \"lesson\": \"mock\", \"next_strategy\": \"mock\"}",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp6_5_13_21_29_37_45_53_61_69_77_85_93",
+      "agent_type": "react",
+      "gold_answer": "Dead Sea",
+      "predicted_answer": "{\"score\": 1, \"reason\": \"mock\", \"failure_reason\": \"mock\", \"lesson\": \"mock\", \"next_strategy\": \"mock\"}",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp7_6_14_22_30_38_46_54_62_70_78_86_94",
+      "agent_type": "react",
+      "gold_answer": "Romance",
+      "predicted_answer": "{\"score\": 1, \"reason\": \"mock\", \"failure_reason\": \"mock\", \"lesson\": \"mock\", \"next_strategy\": \"mock\"}",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp8_7_15_23_31_39_47_55_63_71_79_87_95",
+      "agent_type": "react",
+      "gold_answer": "Himalayas",
+      "predicted_answer": "{\"score\": 1, \"reason\": \"mock\", \"failure_reason\": \"mock\", \"lesson\": \"mock\", \"next_strategy\": \"mock\"}",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp1_0_8_16_24_32_40_48_56_64_72_80_88_96",
+      "agent_type": "react",
+      "gold_answer": "Oxford University",
+      "predicted_answer": "{\"score\": 1, \"reason\": \"mock\", \"failure_reason\": \"mock\", \"lesson\": \"mock\", \"next_strategy\": \"mock\"}",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp2_1_9_17_25_33_41_49_57_65_73_81_89_97",
+      "agent_type": "react",
+      "gold_answer": "River Thames",
+      "predicted_answer": "{\"score\": 1, \"reason\": \"mock\", \"failure_reason\": \"mock\", \"lesson\": \"mock\", \"next_strategy\": \"mock\"}",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp3_2_10_18_26_34_42_50_58_66_74_82_90_98",
+      "agent_type": "react",
+      "gold_answer": "violin",
+      "predicted_answer": "{\"score\": 1, \"reason\": \"mock\", \"failure_reason\": \"mock\", \"lesson\": \"mock\", \"next_strategy\": \"mock\"}",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp4_3_11_19_27_35_43_51_59_67_75_83_91_99",
+      "agent_type": "react",
+      "gold_answer": "Pacific Ocean",
+      "predicted_answer": "{\"score\": 1, \"reason\": \"mock\", \"failure_reason\": \"mock\", \"lesson\": \"mock\", \"next_strategy\": \"mock\"}",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp5_4_12_20_28_36_44_52_60_68_76_84_92",
+      "agent_type": "react",
+      "gold_answer": "mathematics",
+      "predicted_answer": "{\"score\": 1, \"reason\": \"mock\", \"failure_reason\": \"mock\", \"lesson\": \"mock\", \"next_strategy\": \"mock\"}",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp6_5_13_21_29_37_45_53_61_69_77_85_93",
+      "agent_type": "react",
+      "gold_answer": "Dead Sea",
+      "predicted_answer": "{\"score\": 1, \"reason\": \"mock\", \"failure_reason\": \"mock\", \"lesson\": \"mock\", \"next_strategy\": \"mock\"}",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp7_6_14_22_30_38_46_54_62_70_78_86_94",
+      "agent_type": "react",
+      "gold_answer": "Romance",
+      "predicted_answer": "{\"score\": 1, \"reason\": \"mock\", \"failure_reason\": \"mock\", \"lesson\": \"mock\", \"next_strategy\": \"mock\"}",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp8_7_15_23_31_39_47_55_63_71_79_87_95",
+      "agent_type": "react",
+      "gold_answer": "Himalayas",
+      "predicted_answer": "{\"score\": 1, \"reason\": \"mock\", \"failure_reason\": \"mock\", \"lesson\": \"mock\", \"next_strategy\": \"mock\"}",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp1_0_8_16_24_32_40_48_56_64_72_80_88_96",
+      "agent_type": "react",
+      "gold_answer": "Oxford University",
+      "predicted_answer": "{\"score\": 1, \"reason\": \"mock\", \"failure_reason\": \"mock\", \"lesson\": \"mock\", \"next_strategy\": \"mock\"}",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp2_1_9_17_25_33_41_49_57_65_73_81_89_97",
+      "agent_type": "react",
+      "gold_answer": "River Thames",
+      "predicted_answer": "{\"score\": 1, \"reason\": \"mock\", \"failure_reason\": \"mock\", \"lesson\": \"mock\", \"next_strategy\": \"mock\"}",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp3_2_10_18_26_34_42_50_58_66_74_82_90_98",
+      "agent_type": "react",
+      "gold_answer": "violin",
+      "predicted_answer": "{\"score\": 1, \"reason\": \"mock\", \"failure_reason\": \"mock\", \"lesson\": \"mock\", \"next_strategy\": \"mock\"}",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp4_3_11_19_27_35_43_51_59_67_75_83_91_99",
+      "agent_type": "react",
+      "gold_answer": "Pacific Ocean",
+      "predicted_answer": "{\"score\": 1, \"reason\": \"mock\", \"failure_reason\": \"mock\", \"lesson\": \"mock\", \"next_strategy\": \"mock\"}",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp5_4_12_20_28_36_44_52_60_68_76_84_92",
+      "agent_type": "react",
+      "gold_answer": "mathematics",
+      "predicted_answer": "{\"score\": 1, \"reason\": \"mock\", \"failure_reason\": \"mock\", \"lesson\": \"mock\", \"next_strategy\": \"mock\"}",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp6_5_13_21_29_37_45_53_61_69_77_85_93",
+      "agent_type": "react",
+      "gold_answer": "Dead Sea",
+      "predicted_answer": "{\"score\": 1, \"reason\": \"mock\", \"failure_reason\": \"mock\", \"lesson\": \"mock\", \"next_strategy\": \"mock\"}",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp7_6_14_22_30_38_46_54_62_70_78_86_94",
+      "agent_type": "react",
+      "gold_answer": "Romance",
+      "predicted_answer": "{\"score\": 1, \"reason\": \"mock\", \"failure_reason\": \"mock\", \"lesson\": \"mock\", \"next_strategy\": \"mock\"}",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp8_7_15_23_31_39_47_55_63_71_79_87_95",
+      "agent_type": "react",
+      "gold_answer": "Himalayas",
+      "predicted_answer": "{\"score\": 1, \"reason\": \"mock\", \"failure_reason\": \"mock\", \"lesson\": \"mock\", \"next_strategy\": \"mock\"}",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp1_0_8_16_24_32_40_48_56_64_72_80_88_96",
+      "agent_type": "react",
+      "gold_answer": "Oxford University",
+      "predicted_answer": "{\"score\": 1, \"reason\": \"mock\", \"failure_reason\": \"mock\", \"lesson\": \"mock\", \"next_strategy\": \"mock\"}",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp2_1_9_17_25_33_41_49_57_65_73_81_89_97",
+      "agent_type": "react",
+      "gold_answer": "River Thames",
+      "predicted_answer": "{\"score\": 1, \"reason\": \"mock\", \"failure_reason\": \"mock\", \"lesson\": \"mock\", \"next_strategy\": \"mock\"}",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp3_2_10_18_26_34_42_50_58_66_74_82_90_98",
+      "agent_type": "react",
+      "gold_answer": "violin",
+      "predicted_answer": "{\"score\": 1, \"reason\": \"mock\", \"failure_reason\": \"mock\", \"lesson\": \"mock\", \"next_strategy\": \"mock\"}",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp4_3_11_19_27_35_43_51_59_67_75_83_91_99",
+      "agent_type": "react",
+      "gold_answer": "Pacific Ocean",
+      "predicted_answer": "{\"score\": 1, \"reason\": \"mock\", \"failure_reason\": \"mock\", \"lesson\": \"mock\", \"next_strategy\": \"mock\"}",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp5_4_12_20_28_36_44_52_60_68_76_84_92",
+      "agent_type": "react",
+      "gold_answer": "mathematics",
+      "predicted_answer": "{\"score\": 1, \"reason\": \"mock\", \"failure_reason\": \"mock\", \"lesson\": \"mock\", \"next_strategy\": \"mock\"}",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp6_5_13_21_29_37_45_53_61_69_77_85_93",
+      "agent_type": "react",
+      "gold_answer": "Dead Sea",
+      "predicted_answer": "{\"score\": 1, \"reason\": \"mock\", \"failure_reason\": \"mock\", \"lesson\": \"mock\", \"next_strategy\": \"mock\"}",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp7_6_14_22_30_38_46_54_62_70_78_86_94",
+      "agent_type": "react",
+      "gold_answer": "Romance",
+      "predicted_answer": "{\"score\": 1, \"reason\": \"mock\", \"failure_reason\": \"mock\", \"lesson\": \"mock\", \"next_strategy\": \"mock\"}",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp8_7_15_23_31_39_47_55_63_71_79_87_95",
+      "agent_type": "react",
+      "gold_answer": "Himalayas",
+      "predicted_answer": "{\"score\": 1, \"reason\": \"mock\", \"failure_reason\": \"mock\", \"lesson\": \"mock\", \"next_strategy\": \"mock\"}",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp1_0_8_16_24_32_40_48_56_64_72_80_88_96",
+      "agent_type": "react",
+      "gold_answer": "Oxford University",
+      "predicted_answer": "{\"score\": 1, \"reason\": \"mock\", \"failure_reason\": \"mock\", \"lesson\": \"mock\", \"next_strategy\": \"mock\"}",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp2_1_9_17_25_33_41_49_57_65_73_81_89_97",
+      "agent_type": "react",
+      "gold_answer": "River Thames",
+      "predicted_answer": "{\"score\": 1, \"reason\": \"mock\", \"failure_reason\": \"mock\", \"lesson\": \"mock\", \"next_strategy\": \"mock\"}",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp3_2_10_18_26_34_42_50_58_66_74_82_90_98",
+      "agent_type": "react",
+      "gold_answer": "violin",
+      "predicted_answer": "{\"score\": 1, \"reason\": \"mock\", \"failure_reason\": \"mock\", \"lesson\": \"mock\", \"next_strategy\": \"mock\"}",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp4_3_11_19_27_35_43_51_59_67_75_83_91_99",
+      "agent_type": "react",
+      "gold_answer": "Pacific Ocean",
+      "predicted_answer": "{\"score\": 1, \"reason\": \"mock\", \"failure_reason\": \"mock\", \"lesson\": \"mock\", \"next_strategy\": \"mock\"}",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp5_4_12_20_28_36_44_52_60_68_76_84_92",
+      "agent_type": "react",
+      "gold_answer": "mathematics",
+      "predicted_answer": "{\"score\": 1, \"reason\": \"mock\", \"failure_reason\": \"mock\", \"lesson\": \"mock\", \"next_strategy\": \"mock\"}",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp6_5_13_21_29_37_45_53_61_69_77_85_93",
+      "agent_type": "react",
+      "gold_answer": "Dead Sea",
+      "predicted_answer": "{\"score\": 1, \"reason\": \"mock\", \"failure_reason\": \"mock\", \"lesson\": \"mock\", \"next_strategy\": \"mock\"}",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp7_6_14_22_30_38_46_54_62_70_78_86_94",
+      "agent_type": "react",
+      "gold_answer": "Romance",
+      "predicted_answer": "{\"score\": 1, \"reason\": \"mock\", \"failure_reason\": \"mock\", \"lesson\": \"mock\", \"next_strategy\": \"mock\"}",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp8_7_15_23_31_39_47_55_63_71_79_87_95",
+      "agent_type": "react",
+      "gold_answer": "Himalayas",
+      "predicted_answer": "{\"score\": 1, \"reason\": \"mock\", \"failure_reason\": \"mock\", \"lesson\": \"mock\", \"next_strategy\": \"mock\"}",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp1_0_8_16_24_32_40_48_56_64_72_80_88_96",
+      "agent_type": "react",
+      "gold_answer": "Oxford University",
+      "predicted_answer": "{\"score\": 1, \"reason\": \"mock\", \"failure_reason\": \"mock\", \"lesson\": \"mock\", \"next_strategy\": \"mock\"}",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp2_1_9_17_25_33_41_49_57_65_73_81_89_97",
+      "agent_type": "react",
+      "gold_answer": "River Thames",
+      "predicted_answer": "{\"score\": 1, \"reason\": \"mock\", \"failure_reason\": \"mock\", \"lesson\": \"mock\", \"next_strategy\": \"mock\"}",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp3_2_10_18_26_34_42_50_58_66_74_82_90_98",
+      "agent_type": "react",
+      "gold_answer": "violin",
+      "predicted_answer": "{\"score\": 1, \"reason\": \"mock\", \"failure_reason\": \"mock\", \"lesson\": \"mock\", \"next_strategy\": \"mock\"}",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp4_3_11_19_27_35_43_51_59_67_75_83_91_99",
+      "agent_type": "react",
+      "gold_answer": "Pacific Ocean",
+      "predicted_answer": "{\"score\": 1, \"reason\": \"mock\", \"failure_reason\": \"mock\", \"lesson\": \"mock\", \"next_strategy\": \"mock\"}",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp5_4_12_20_28_36_44_52_60_68_76_84_92",
+      "agent_type": "react",
+      "gold_answer": "mathematics",
+      "predicted_answer": "{\"score\": 1, \"reason\": \"mock\", \"failure_reason\": \"mock\", \"lesson\": \"mock\", \"next_strategy\": \"mock\"}",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp6_5_13_21_29_37_45_53_61_69_77_85_93",
+      "agent_type": "react",
+      "gold_answer": "Dead Sea",
+      "predicted_answer": "{\"score\": 1, \"reason\": \"mock\", \"failure_reason\": \"mock\", \"lesson\": \"mock\", \"next_strategy\": \"mock\"}",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp7_6_14_22_30_38_46_54_62_70_78_86_94",
+      "agent_type": "react",
+      "gold_answer": "Romance",
+      "predicted_answer": "{\"score\": 1, \"reason\": \"mock\", \"failure_reason\": \"mock\", \"lesson\": \"mock\", \"next_strategy\": \"mock\"}",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp8_7_15_23_31_39_47_55_63_71_79_87_95",
+      "agent_type": "react",
+      "gold_answer": "Himalayas",
+      "predicted_answer": "{\"score\": 1, \"reason\": \"mock\", \"failure_reason\": \"mock\", \"lesson\": \"mock\", \"next_strategy\": \"mock\"}",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp1_0_8_16_24_32_40_48_56_64_72_80_88_96",
+      "agent_type": "react",
+      "gold_answer": "Oxford University",
+      "predicted_answer": "{\"score\": 1, \"reason\": \"mock\", \"failure_reason\": \"mock\", \"lesson\": \"mock\", \"next_strategy\": \"mock\"}",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp2_1_9_17_25_33_41_49_57_65_73_81_89_97",
+      "agent_type": "react",
+      "gold_answer": "River Thames",
+      "predicted_answer": "{\"score\": 1, \"reason\": \"mock\", \"failure_reason\": \"mock\", \"lesson\": \"mock\", \"next_strategy\": \"mock\"}",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp3_2_10_18_26_34_42_50_58_66_74_82_90_98",
+      "agent_type": "react",
+      "gold_answer": "violin",
+      "predicted_answer": "{\"score\": 1, \"reason\": \"mock\", \"failure_reason\": \"mock\", \"lesson\": \"mock\", \"next_strategy\": \"mock\"}",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp4_3_11_19_27_35_43_51_59_67_75_83_91_99",
+      "agent_type": "react",
+      "gold_answer": "Pacific Ocean",
+      "predicted_answer": "{\"score\": 1, \"reason\": \"mock\", \"failure_reason\": \"mock\", \"lesson\": \"mock\", \"next_strategy\": \"mock\"}",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp5_4_12_20_28_36_44_52_60_68_76_84_92",
+      "agent_type": "react",
+      "gold_answer": "mathematics",
+      "predicted_answer": "{\"score\": 1, \"reason\": \"mock\", \"failure_reason\": \"mock\", \"lesson\": \"mock\", \"next_strategy\": \"mock\"}",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp6_5_13_21_29_37_45_53_61_69_77_85_93",
+      "agent_type": "react",
+      "gold_answer": "Dead Sea",
+      "predicted_answer": "{\"score\": 1, \"reason\": \"mock\", \"failure_reason\": \"mock\", \"lesson\": \"mock\", \"next_strategy\": \"mock\"}",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp7_6_14_22_30_38_46_54_62_70_78_86_94",
+      "agent_type": "react",
+      "gold_answer": "Romance",
+      "predicted_answer": "{\"score\": 1, \"reason\": \"mock\", \"failure_reason\": \"mock\", \"lesson\": \"mock\", \"next_strategy\": \"mock\"}",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp8_7_15_23_31_39_47_55_63_71_79_87_95",
+      "agent_type": "react",
+      "gold_answer": "Himalayas",
+      "predicted_answer": "{\"score\": 1, \"reason\": \"mock\", \"failure_reason\": \"mock\", \"lesson\": \"mock\", \"next_strategy\": \"mock\"}",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp1_0_8_16_24_32_40_48_56_64_72_80_88_96",
+      "agent_type": "react",
+      "gold_answer": "Oxford University",
+      "predicted_answer": "{\"score\": 1, \"reason\": \"mock\", \"failure_reason\": \"mock\", \"lesson\": \"mock\", \"next_strategy\": \"mock\"}",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp2_1_9_17_25_33_41_49_57_65_73_81_89_97",
+      "agent_type": "react",
+      "gold_answer": "River Thames",
+      "predicted_answer": "{\"score\": 1, \"reason\": \"mock\", \"failure_reason\": \"mock\", \"lesson\": \"mock\", \"next_strategy\": \"mock\"}",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp3_2_10_18_26_34_42_50_58_66_74_82_90_98",
+      "agent_type": "react",
+      "gold_answer": "violin",
+      "predicted_answer": "{\"score\": 1, \"reason\": \"mock\", \"failure_reason\": \"mock\", \"lesson\": \"mock\", \"next_strategy\": \"mock\"}",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp4_3_11_19_27_35_43_51_59_67_75_83_91_99",
+      "agent_type": "react",
+      "gold_answer": "Pacific Ocean",
+      "predicted_answer": "{\"score\": 1, \"reason\": \"mock\", \"failure_reason\": \"mock\", \"lesson\": \"mock\", \"next_strategy\": \"mock\"}",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp5_4_12_20_28_36_44_52_60_68_76_84_92",
+      "agent_type": "react",
+      "gold_answer": "mathematics",
+      "predicted_answer": "{\"score\": 1, \"reason\": \"mock\", \"failure_reason\": \"mock\", \"lesson\": \"mock\", \"next_strategy\": \"mock\"}",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp6_5_13_21_29_37_45_53_61_69_77_85_93",
+      "agent_type": "react",
+      "gold_answer": "Dead Sea",
+      "predicted_answer": "{\"score\": 1, \"reason\": \"mock\", \"failure_reason\": \"mock\", \"lesson\": \"mock\", \"next_strategy\": \"mock\"}",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp7_6_14_22_30_38_46_54_62_70_78_86_94",
+      "agent_type": "react",
+      "gold_answer": "Romance",
+      "predicted_answer": "{\"score\": 1, \"reason\": \"mock\", \"failure_reason\": \"mock\", \"lesson\": \"mock\", \"next_strategy\": \"mock\"}",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp8_7_15_23_31_39_47_55_63_71_79_87_95",
+      "agent_type": "react",
+      "gold_answer": "Himalayas",
+      "predicted_answer": "{\"score\": 1, \"reason\": \"mock\", \"failure_reason\": \"mock\", \"lesson\": \"mock\", \"next_strategy\": \"mock\"}",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp1_0_8_16_24_32_40_48_56_64_72_80_88_96",
+      "agent_type": "react",
+      "gold_answer": "Oxford University",
+      "predicted_answer": "{\"score\": 1, \"reason\": \"mock\", \"failure_reason\": \"mock\", \"lesson\": \"mock\", \"next_strategy\": \"mock\"}",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp2_1_9_17_25_33_41_49_57_65_73_81_89_97",
+      "agent_type": "react",
+      "gold_answer": "River Thames",
+      "predicted_answer": "{\"score\": 1, \"reason\": \"mock\", \"failure_reason\": \"mock\", \"lesson\": \"mock\", \"next_strategy\": \"mock\"}",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp3_2_10_18_26_34_42_50_58_66_74_82_90_98",
+      "agent_type": "react",
+      "gold_answer": "violin",
+      "predicted_answer": "{\"score\": 1, \"reason\": \"mock\", \"failure_reason\": \"mock\", \"lesson\": \"mock\", \"next_strategy\": \"mock\"}",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp4_3_11_19_27_35_43_51_59_67_75_83_91_99",
+      "agent_type": "react",
+      "gold_answer": "Pacific Ocean",
+      "predicted_answer": "{\"score\": 1, \"reason\": \"mock\", \"failure_reason\": \"mock\", \"lesson\": \"mock\", \"next_strategy\": \"mock\"}",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp5_4_12_20_28_36_44_52_60_68_76_84_92",
+      "agent_type": "react",
+      "gold_answer": "mathematics",
+      "predicted_answer": "{\"score\": 1, \"reason\": \"mock\", \"failure_reason\": \"mock\", \"lesson\": \"mock\", \"next_strategy\": \"mock\"}",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp6_5_13_21_29_37_45_53_61_69_77_85_93",
+      "agent_type": "react",
+      "gold_answer": "Dead Sea",
+      "predicted_answer": "{\"score\": 1, \"reason\": \"mock\", \"failure_reason\": \"mock\", \"lesson\": \"mock\", \"next_strategy\": \"mock\"}",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp7_6_14_22_30_38_46_54_62_70_78_86_94",
+      "agent_type": "react",
+      "gold_answer": "Romance",
+      "predicted_answer": "{\"score\": 1, \"reason\": \"mock\", \"failure_reason\": \"mock\", \"lesson\": \"mock\", \"next_strategy\": \"mock\"}",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp8_7_15_23_31_39_47_55_63_71_79_87_95",
+      "agent_type": "react",
+      "gold_answer": "Himalayas",
+      "predicted_answer": "{\"score\": 1, \"reason\": \"mock\", \"failure_reason\": \"mock\", \"lesson\": \"mock\", \"next_strategy\": \"mock\"}",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp1_0_8_16_24_32_40_48_56_64_72_80_88_96",
+      "agent_type": "react",
+      "gold_answer": "Oxford University",
+      "predicted_answer": "{\"score\": 1, \"reason\": \"mock\", \"failure_reason\": \"mock\", \"lesson\": \"mock\", \"next_strategy\": \"mock\"}",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp2_1_9_17_25_33_41_49_57_65_73_81_89_97",
+      "agent_type": "react",
+      "gold_answer": "River Thames",
+      "predicted_answer": "{\"score\": 1, \"reason\": \"mock\", \"failure_reason\": \"mock\", \"lesson\": \"mock\", \"next_strategy\": \"mock\"}",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp3_2_10_18_26_34_42_50_58_66_74_82_90_98",
+      "agent_type": "react",
+      "gold_answer": "violin",
+      "predicted_answer": "{\"score\": 1, \"reason\": \"mock\", \"failure_reason\": \"mock\", \"lesson\": \"mock\", \"next_strategy\": \"mock\"}",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp4_3_11_19_27_35_43_51_59_67_75_83_91_99",
+      "agent_type": "react",
+      "gold_answer": "Pacific Ocean",
+      "predicted_answer": "{\"score\": 1, \"reason\": \"mock\", \"failure_reason\": \"mock\", \"lesson\": \"mock\", \"next_strategy\": \"mock\"}",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp5_4_12_20_28_36_44_52_60_68_76_84_92",
+      "agent_type": "react",
+      "gold_answer": "mathematics",
+      "predicted_answer": "{\"score\": 1, \"reason\": \"mock\", \"failure_reason\": \"mock\", \"lesson\": \"mock\", \"next_strategy\": \"mock\"}",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp6_5_13_21_29_37_45_53_61_69_77_85_93",
+      "agent_type": "react",
+      "gold_answer": "Dead Sea",
+      "predicted_answer": "{\"score\": 1, \"reason\": \"mock\", \"failure_reason\": \"mock\", \"lesson\": \"mock\", \"next_strategy\": \"mock\"}",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp7_6_14_22_30_38_46_54_62_70_78_86_94",
+      "agent_type": "react",
+      "gold_answer": "Romance",
+      "predicted_answer": "{\"score\": 1, \"reason\": \"mock\", \"failure_reason\": \"mock\", \"lesson\": \"mock\", \"next_strategy\": \"mock\"}",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp8_7_15_23_31_39_47_55_63_71_79_87_95",
+      "agent_type": "react",
+      "gold_answer": "Himalayas",
+      "predicted_answer": "{\"score\": 1, \"reason\": \"mock\", \"failure_reason\": \"mock\", \"lesson\": \"mock\", \"next_strategy\": \"mock\"}",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp1_0_8_16_24_32_40_48_56_64_72_80_88_96",
+      "agent_type": "react",
+      "gold_answer": "Oxford University",
+      "predicted_answer": "{\"score\": 1, \"reason\": \"mock\", \"failure_reason\": \"mock\", \"lesson\": \"mock\", \"next_strategy\": \"mock\"}",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp2_1_9_17_25_33_41_49_57_65_73_81_89_97",
+      "agent_type": "react",
+      "gold_answer": "River Thames",
+      "predicted_answer": "{\"score\": 1, \"reason\": \"mock\", \"failure_reason\": \"mock\", \"lesson\": \"mock\", \"next_strategy\": \"mock\"}",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp3_2_10_18_26_34_42_50_58_66_74_82_90_98",
+      "agent_type": "react",
+      "gold_answer": "violin",
+      "predicted_answer": "{\"score\": 1, \"reason\": \"mock\", \"failure_reason\": \"mock\", \"lesson\": \"mock\", \"next_strategy\": \"mock\"}",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp4_3_11_19_27_35_43_51_59_67_75_83_91_99",
+      "agent_type": "react",
+      "gold_answer": "Pacific Ocean",
+      "predicted_answer": "{\"score\": 1, \"reason\": \"mock\", \"failure_reason\": \"mock\", \"lesson\": \"mock\", \"next_strategy\": \"mock\"}",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp5_4_12_20_28_36_44_52_60_68_76_84_92",
+      "agent_type": "react",
+      "gold_answer": "mathematics",
+      "predicted_answer": "{\"score\": 1, \"reason\": \"mock\", \"failure_reason\": \"mock\", \"lesson\": \"mock\", \"next_strategy\": \"mock\"}",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp6_5_13_21_29_37_45_53_61_69_77_85_93",
+      "agent_type": "react",
+      "gold_answer": "Dead Sea",
+      "predicted_answer": "{\"score\": 1, \"reason\": \"mock\", \"failure_reason\": \"mock\", \"lesson\": \"mock\", \"next_strategy\": \"mock\"}",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp7_6_14_22_30_38_46_54_62_70_78_86_94",
+      "agent_type": "react",
+      "gold_answer": "Romance",
+      "predicted_answer": "{\"score\": 1, \"reason\": \"mock\", \"failure_reason\": \"mock\", \"lesson\": \"mock\", \"next_strategy\": \"mock\"}",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp8_7_15_23_31_39_47_55_63_71_79_87_95",
+      "agent_type": "react",
+      "gold_answer": "Himalayas",
+      "predicted_answer": "{\"score\": 1, \"reason\": \"mock\", \"failure_reason\": \"mock\", \"lesson\": \"mock\", \"next_strategy\": \"mock\"}",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp1_0_8_16_24_32_40_48_56_64_72_80_88_96",
+      "agent_type": "react",
+      "gold_answer": "Oxford University",
+      "predicted_answer": "{\"score\": 1, \"reason\": \"mock\", \"failure_reason\": \"mock\", \"lesson\": \"mock\", \"next_strategy\": \"mock\"}",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp2_1_9_17_25_33_41_49_57_65_73_81_89_97",
+      "agent_type": "react",
+      "gold_answer": "River Thames",
+      "predicted_answer": "{\"score\": 1, \"reason\": \"mock\", \"failure_reason\": \"mock\", \"lesson\": \"mock\", \"next_strategy\": \"mock\"}",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp3_2_10_18_26_34_42_50_58_66_74_82_90_98",
+      "agent_type": "react",
+      "gold_answer": "violin",
+      "predicted_answer": "{\"score\": 1, \"reason\": \"mock\", \"failure_reason\": \"mock\", \"lesson\": \"mock\", \"next_strategy\": \"mock\"}",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp4_3_11_19_27_35_43_51_59_67_75_83_91_99",
+      "agent_type": "react",
+      "gold_answer": "Pacific Ocean",
+      "predicted_answer": "{\"score\": 1, \"reason\": \"mock\", \"failure_reason\": \"mock\", \"lesson\": \"mock\", \"next_strategy\": \"mock\"}",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp5_4_12_20_28_36_44_52_60_68_76_84_92",
+      "agent_type": "react",
+      "gold_answer": "mathematics",
+      "predicted_answer": "{\"score\": 1, \"reason\": \"mock\", \"failure_reason\": \"mock\", \"lesson\": \"mock\", \"next_strategy\": \"mock\"}",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp6_5_13_21_29_37_45_53_61_69_77_85_93",
+      "agent_type": "react",
+      "gold_answer": "Dead Sea",
+      "predicted_answer": "{\"score\": 1, \"reason\": \"mock\", \"failure_reason\": \"mock\", \"lesson\": \"mock\", \"next_strategy\": \"mock\"}",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp7_6_14_22_30_38_46_54_62_70_78_86_94",
+      "agent_type": "react",
+      "gold_answer": "Romance",
+      "predicted_answer": "{\"score\": 1, \"reason\": \"mock\", \"failure_reason\": \"mock\", \"lesson\": \"mock\", \"next_strategy\": \"mock\"}",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp8_7_15_23_31_39_47_55_63_71_79_87_95",
+      "agent_type": "react",
+      "gold_answer": "Himalayas",
+      "predicted_answer": "{\"score\": 1, \"reason\": \"mock\", \"failure_reason\": \"mock\", \"lesson\": \"mock\", \"next_strategy\": \"mock\"}",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp1_0_8_16_24_32_40_48_56_64_72_80_88_96",
+      "agent_type": "react",
+      "gold_answer": "Oxford University",
+      "predicted_answer": "{\"score\": 1, \"reason\": \"mock\", \"failure_reason\": \"mock\", \"lesson\": \"mock\", \"next_strategy\": \"mock\"}",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp2_1_9_17_25_33_41_49_57_65_73_81_89_97",
+      "agent_type": "react",
+      "gold_answer": "River Thames",
+      "predicted_answer": "{\"score\": 1, \"reason\": \"mock\", \"failure_reason\": \"mock\", \"lesson\": \"mock\", \"next_strategy\": \"mock\"}",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp3_2_10_18_26_34_42_50_58_66_74_82_90_98",
+      "agent_type": "react",
+      "gold_answer": "violin",
+      "predicted_answer": "{\"score\": 1, \"reason\": \"mock\", \"failure_reason\": \"mock\", \"lesson\": \"mock\", \"next_strategy\": \"mock\"}",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp4_3_11_19_27_35_43_51_59_67_75_83_91_99",
+      "agent_type": "react",
+      "gold_answer": "Pacific Ocean",
+      "predicted_answer": "{\"score\": 1, \"reason\": \"mock\", \"failure_reason\": \"mock\", \"lesson\": \"mock\", \"next_strategy\": \"mock\"}",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp1_0_8_16_24_32_40_48_56_64_72_80_88_96",
+      "agent_type": "reflexion",
+      "gold_answer": "Oxford University",
+      "predicted_answer": "{\"score\": 1, \"reason\": \"mock\", \"failure_reason\": \"mock\", \"lesson\": \"mock\", \"next_strategy\": \"mock\"}",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp2_1_9_17_25_33_41_49_57_65_73_81_89_97",
+      "agent_type": "reflexion",
+      "gold_answer": "River Thames",
+      "predicted_answer": "{\"score\": 1, \"reason\": \"mock\", \"failure_reason\": \"mock\", \"lesson\": \"mock\", \"next_strategy\": \"mock\"}",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp3_2_10_18_26_34_42_50_58_66_74_82_90_98",
+      "agent_type": "reflexion",
+      "gold_answer": "violin",
+      "predicted_answer": "{\"score\": 1, \"reason\": \"mock\", \"failure_reason\": \"mock\", \"lesson\": \"mock\", \"next_strategy\": \"mock\"}",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp4_3_11_19_27_35_43_51_59_67_75_83_91_99",
+      "agent_type": "reflexion",
+      "gold_answer": "Pacific Ocean",
+      "predicted_answer": "{\"score\": 1, \"reason\": \"mock\", \"failure_reason\": \"mock\", \"lesson\": \"mock\", \"next_strategy\": \"mock\"}",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp5_4_12_20_28_36_44_52_60_68_76_84_92",
+      "agent_type": "reflexion",
+      "gold_answer": "mathematics",
+      "predicted_answer": "{\"score\": 1, \"reason\": \"mock\", \"failure_reason\": \"mock\", \"lesson\": \"mock\", \"next_strategy\": \"mock\"}",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp6_5_13_21_29_37_45_53_61_69_77_85_93",
+      "agent_type": "reflexion",
+      "gold_answer": "Dead Sea",
+      "predicted_answer": "{\"score\": 1, \"reason\": \"mock\", \"failure_reason\": \"mock\", \"lesson\": \"mock\", \"next_strategy\": \"mock\"}",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp7_6_14_22_30_38_46_54_62_70_78_86_94",
+      "agent_type": "reflexion",
+      "gold_answer": "Romance",
+      "predicted_answer": "{\"score\": 1, \"reason\": \"mock\", \"failure_reason\": \"mock\", \"lesson\": \"mock\", \"next_strategy\": \"mock\"}",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp8_7_15_23_31_39_47_55_63_71_79_87_95",
+      "agent_type": "reflexion",
+      "gold_answer": "Himalayas",
+      "predicted_answer": "{\"score\": 1, \"reason\": \"mock\", \"failure_reason\": \"mock\", \"lesson\": \"mock\", \"next_strategy\": \"mock\"}",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp1_0_8_16_24_32_40_48_56_64_72_80_88_96",
+      "agent_type": "reflexion",
+      "gold_answer": "Oxford University",
+      "predicted_answer": "{\"score\": 1, \"reason\": \"mock\", \"failure_reason\": \"mock\", \"lesson\": \"mock\", \"next_strategy\": \"mock\"}",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp2_1_9_17_25_33_41_49_57_65_73_81_89_97",
+      "agent_type": "reflexion",
+      "gold_answer": "River Thames",
+      "predicted_answer": "{\"score\": 1, \"reason\": \"mock\", \"failure_reason\": \"mock\", \"lesson\": \"mock\", \"next_strategy\": \"mock\"}",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp3_2_10_18_26_34_42_50_58_66_74_82_90_98",
+      "agent_type": "reflexion",
+      "gold_answer": "violin",
+      "predicted_answer": "{\"score\": 1, \"reason\": \"mock\", \"failure_reason\": \"mock\", \"lesson\": \"mock\", \"next_strategy\": \"mock\"}",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp4_3_11_19_27_35_43_51_59_67_75_83_91_99",
+      "agent_type": "reflexion",
+      "gold_answer": "Pacific Ocean",
+      "predicted_answer": "{\"score\": 1, \"reason\": \"mock\", \"failure_reason\": \"mock\", \"lesson\": \"mock\", \"next_strategy\": \"mock\"}",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp5_4_12_20_28_36_44_52_60_68_76_84_92",
+      "agent_type": "reflexion",
+      "gold_answer": "mathematics",
+      "predicted_answer": "{\"score\": 1, \"reason\": \"mock\", \"failure_reason\": \"mock\", \"lesson\": \"mock\", \"next_strategy\": \"mock\"}",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp6_5_13_21_29_37_45_53_61_69_77_85_93",
+      "agent_type": "reflexion",
+      "gold_answer": "Dead Sea",
+      "predicted_answer": "{\"score\": 1, \"reason\": \"mock\", \"failure_reason\": \"mock\", \"lesson\": \"mock\", \"next_strategy\": \"mock\"}",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp7_6_14_22_30_38_46_54_62_70_78_86_94",
+      "agent_type": "reflexion",
+      "gold_answer": "Romance",
+      "predicted_answer": "{\"score\": 1, \"reason\": \"mock\", \"failure_reason\": \"mock\", \"lesson\": \"mock\", \"next_strategy\": \"mock\"}",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp8_7_15_23_31_39_47_55_63_71_79_87_95",
+      "agent_type": "reflexion",
+      "gold_answer": "Himalayas",
+      "predicted_answer": "{\"score\": 1, \"reason\": \"mock\", \"failure_reason\": \"mock\", \"lesson\": \"mock\", \"next_strategy\": \"mock\"}",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp1_0_8_16_24_32_40_48_56_64_72_80_88_96",
+      "agent_type": "reflexion",
+      "gold_answer": "Oxford University",
+      "predicted_answer": "{\"score\": 1, \"reason\": \"mock\", \"failure_reason\": \"mock\", \"lesson\": \"mock\", \"next_strategy\": \"mock\"}",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp2_1_9_17_25_33_41_49_57_65_73_81_89_97",
+      "agent_type": "reflexion",
+      "gold_answer": "River Thames",
+      "predicted_answer": "{\"score\": 1, \"reason\": \"mock\", \"failure_reason\": \"mock\", \"lesson\": \"mock\", \"next_strategy\": \"mock\"}",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp3_2_10_18_26_34_42_50_58_66_74_82_90_98",
+      "agent_type": "reflexion",
+      "gold_answer": "violin",
+      "predicted_answer": "{\"score\": 1, \"reason\": \"mock\", \"failure_reason\": \"mock\", \"lesson\": \"mock\", \"next_strategy\": \"mock\"}",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp4_3_11_19_27_35_43_51_59_67_75_83_91_99",
+      "agent_type": "reflexion",
+      "gold_answer": "Pacific Ocean",
+      "predicted_answer": "{\"score\": 1, \"reason\": \"mock\", \"failure_reason\": \"mock\", \"lesson\": \"mock\", \"next_strategy\": \"mock\"}",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp5_4_12_20_28_36_44_52_60_68_76_84_92",
+      "agent_type": "reflexion",
+      "gold_answer": "mathematics",
+      "predicted_answer": "{\"score\": 1, \"reason\": \"mock\", \"failure_reason\": \"mock\", \"lesson\": \"mock\", \"next_strategy\": \"mock\"}",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp6_5_13_21_29_37_45_53_61_69_77_85_93",
+      "agent_type": "reflexion",
+      "gold_answer": "Dead Sea",
+      "predicted_answer": "{\"score\": 1, \"reason\": \"mock\", \"failure_reason\": \"mock\", \"lesson\": \"mock\", \"next_strategy\": \"mock\"}",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp7_6_14_22_30_38_46_54_62_70_78_86_94",
+      "agent_type": "reflexion",
+      "gold_answer": "Romance",
+      "predicted_answer": "{\"score\": 1, \"reason\": \"mock\", \"failure_reason\": \"mock\", \"lesson\": \"mock\", \"next_strategy\": \"mock\"}",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp8_7_15_23_31_39_47_55_63_71_79_87_95",
+      "agent_type": "reflexion",
+      "gold_answer": "Himalayas",
+      "predicted_answer": "{\"score\": 1, \"reason\": \"mock\", \"failure_reason\": \"mock\", \"lesson\": \"mock\", \"next_strategy\": \"mock\"}",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp1_0_8_16_24_32_40_48_56_64_72_80_88_96",
+      "agent_type": "reflexion",
+      "gold_answer": "Oxford University",
+      "predicted_answer": "{\"score\": 1, \"reason\": \"mock\", \"failure_reason\": \"mock\", \"lesson\": \"mock\", \"next_strategy\": \"mock\"}",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp2_1_9_17_25_33_41_49_57_65_73_81_89_97",
+      "agent_type": "reflexion",
+      "gold_answer": "River Thames",
+      "predicted_answer": "{\"score\": 1, \"reason\": \"mock\", \"failure_reason\": \"mock\", \"lesson\": \"mock\", \"next_strategy\": \"mock\"}",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp3_2_10_18_26_34_42_50_58_66_74_82_90_98",
+      "agent_type": "reflexion",
+      "gold_answer": "violin",
+      "predicted_answer": "{\"score\": 1, \"reason\": \"mock\", \"failure_reason\": \"mock\", \"lesson\": \"mock\", \"next_strategy\": \"mock\"}",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp4_3_11_19_27_35_43_51_59_67_75_83_91_99",
+      "agent_type": "reflexion",
+      "gold_answer": "Pacific Ocean",
+      "predicted_answer": "{\"score\": 1, \"reason\": \"mock\", \"failure_reason\": \"mock\", \"lesson\": \"mock\", \"next_strategy\": \"mock\"}",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp5_4_12_20_28_36_44_52_60_68_76_84_92",
+      "agent_type": "reflexion",
+      "gold_answer": "mathematics",
+      "predicted_answer": "{\"score\": 1, \"reason\": \"mock\", \"failure_reason\": \"mock\", \"lesson\": \"mock\", \"next_strategy\": \"mock\"}",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp6_5_13_21_29_37_45_53_61_69_77_85_93",
+      "agent_type": "reflexion",
+      "gold_answer": "Dead Sea",
+      "predicted_answer": "{\"score\": 1, \"reason\": \"mock\", \"failure_reason\": \"mock\", \"lesson\": \"mock\", \"next_strategy\": \"mock\"}",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp7_6_14_22_30_38_46_54_62_70_78_86_94",
+      "agent_type": "reflexion",
+      "gold_answer": "Romance",
+      "predicted_answer": "{\"score\": 1, \"reason\": \"mock\", \"failure_reason\": \"mock\", \"lesson\": \"mock\", \"next_strategy\": \"mock\"}",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp8_7_15_23_31_39_47_55_63_71_79_87_95",
+      "agent_type": "reflexion",
+      "gold_answer": "Himalayas",
+      "predicted_answer": "{\"score\": 1, \"reason\": \"mock\", \"failure_reason\": \"mock\", \"lesson\": \"mock\", \"next_strategy\": \"mock\"}",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp1_0_8_16_24_32_40_48_56_64_72_80_88_96",
+      "agent_type": "reflexion",
+      "gold_answer": "Oxford University",
+      "predicted_answer": "{\"score\": 1, \"reason\": \"mock\", \"failure_reason\": \"mock\", \"lesson\": \"mock\", \"next_strategy\": \"mock\"}",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp2_1_9_17_25_33_41_49_57_65_73_81_89_97",
+      "agent_type": "reflexion",
+      "gold_answer": "River Thames",
+      "predicted_answer": "{\"score\": 1, \"reason\": \"mock\", \"failure_reason\": \"mock\", \"lesson\": \"mock\", \"next_strategy\": \"mock\"}",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp3_2_10_18_26_34_42_50_58_66_74_82_90_98",
+      "agent_type": "reflexion",
+      "gold_answer": "violin",
+      "predicted_answer": "{\"score\": 1, \"reason\": \"mock\", \"failure_reason\": \"mock\", \"lesson\": \"mock\", \"next_strategy\": \"mock\"}",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp4_3_11_19_27_35_43_51_59_67_75_83_91_99",
+      "agent_type": "reflexion",
+      "gold_answer": "Pacific Ocean",
+      "predicted_answer": "{\"score\": 1, \"reason\": \"mock\", \"failure_reason\": \"mock\", \"lesson\": \"mock\", \"next_strategy\": \"mock\"}",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp5_4_12_20_28_36_44_52_60_68_76_84_92",
+      "agent_type": "reflexion",
+      "gold_answer": "mathematics",
+      "predicted_answer": "{\"score\": 1, \"reason\": \"mock\", \"failure_reason\": \"mock\", \"lesson\": \"mock\", \"next_strategy\": \"mock\"}",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp6_5_13_21_29_37_45_53_61_69_77_85_93",
+      "agent_type": "reflexion",
+      "gold_answer": "Dead Sea",
+      "predicted_answer": "{\"score\": 1, \"reason\": \"mock\", \"failure_reason\": \"mock\", \"lesson\": \"mock\", \"next_strategy\": \"mock\"}",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp7_6_14_22_30_38_46_54_62_70_78_86_94",
+      "agent_type": "reflexion",
+      "gold_answer": "Romance",
+      "predicted_answer": "{\"score\": 1, \"reason\": \"mock\", \"failure_reason\": \"mock\", \"lesson\": \"mock\", \"next_strategy\": \"mock\"}",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp8_7_15_23_31_39_47_55_63_71_79_87_95",
+      "agent_type": "reflexion",
+      "gold_answer": "Himalayas",
+      "predicted_answer": "{\"score\": 1, \"reason\": \"mock\", \"failure_reason\": \"mock\", \"lesson\": \"mock\", \"next_strategy\": \"mock\"}",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp1_0_8_16_24_32_40_48_56_64_72_80_88_96",
+      "agent_type": "reflexion",
+      "gold_answer": "Oxford University",
+      "predicted_answer": "{\"score\": 1, \"reason\": \"mock\", \"failure_reason\": \"mock\", \"lesson\": \"mock\", \"next_strategy\": \"mock\"}",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp2_1_9_17_25_33_41_49_57_65_73_81_89_97",
+      "agent_type": "reflexion",
+      "gold_answer": "River Thames",
+      "predicted_answer": "{\"score\": 1, \"reason\": \"mock\", \"failure_reason\": \"mock\", \"lesson\": \"mock\", \"next_strategy\": \"mock\"}",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp3_2_10_18_26_34_42_50_58_66_74_82_90_98",
+      "agent_type": "reflexion",
+      "gold_answer": "violin",
+      "predicted_answer": "{\"score\": 1, \"reason\": \"mock\", \"failure_reason\": \"mock\", \"lesson\": \"mock\", \"next_strategy\": \"mock\"}",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp4_3_11_19_27_35_43_51_59_67_75_83_91_99",
+      "agent_type": "reflexion",
+      "gold_answer": "Pacific Ocean",
+      "predicted_answer": "{\"score\": 1, \"reason\": \"mock\", \"failure_reason\": \"mock\", \"lesson\": \"mock\", \"next_strategy\": \"mock\"}",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp5_4_12_20_28_36_44_52_60_68_76_84_92",
+      "agent_type": "reflexion",
+      "gold_answer": "mathematics",
+      "predicted_answer": "{\"score\": 1, \"reason\": \"mock\", \"failure_reason\": \"mock\", \"lesson\": \"mock\", \"next_strategy\": \"mock\"}",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp6_5_13_21_29_37_45_53_61_69_77_85_93",
+      "agent_type": "reflexion",
+      "gold_answer": "Dead Sea",
+      "predicted_answer": "{\"score\": 1, \"reason\": \"mock\", \"failure_reason\": \"mock\", \"lesson\": \"mock\", \"next_strategy\": \"mock\"}",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp7_6_14_22_30_38_46_54_62_70_78_86_94",
+      "agent_type": "reflexion",
+      "gold_answer": "Romance",
+      "predicted_answer": "{\"score\": 1, \"reason\": \"mock\", \"failure_reason\": \"mock\", \"lesson\": \"mock\", \"next_strategy\": \"mock\"}",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp8_7_15_23_31_39_47_55_63_71_79_87_95",
+      "agent_type": "reflexion",
+      "gold_answer": "Himalayas",
+      "predicted_answer": "{\"score\": 1, \"reason\": \"mock\", \"failure_reason\": \"mock\", \"lesson\": \"mock\", \"next_strategy\": \"mock\"}",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp1_0_8_16_24_32_40_48_56_64_72_80_88_96",
+      "agent_type": "reflexion",
+      "gold_answer": "Oxford University",
+      "predicted_answer": "{\"score\": 1, \"reason\": \"mock\", \"failure_reason\": \"mock\", \"lesson\": \"mock\", \"next_strategy\": \"mock\"}",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp2_1_9_17_25_33_41_49_57_65_73_81_89_97",
+      "agent_type": "reflexion",
+      "gold_answer": "River Thames",
+      "predicted_answer": "{\"score\": 1, \"reason\": \"mock\", \"failure_reason\": \"mock\", \"lesson\": \"mock\", \"next_strategy\": \"mock\"}",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp3_2_10_18_26_34_42_50_58_66_74_82_90_98",
+      "agent_type": "reflexion",
+      "gold_answer": "violin",
+      "predicted_answer": "{\"score\": 1, \"reason\": \"mock\", \"failure_reason\": \"mock\", \"lesson\": \"mock\", \"next_strategy\": \"mock\"}",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp4_3_11_19_27_35_43_51_59_67_75_83_91_99",
+      "agent_type": "reflexion",
+      "gold_answer": "Pacific Ocean",
+      "predicted_answer": "{\"score\": 1, \"reason\": \"mock\", \"failure_reason\": \"mock\", \"lesson\": \"mock\", \"next_strategy\": \"mock\"}",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp5_4_12_20_28_36_44_52_60_68_76_84_92",
+      "agent_type": "reflexion",
+      "gold_answer": "mathematics",
+      "predicted_answer": "{\"score\": 1, \"reason\": \"mock\", \"failure_reason\": \"mock\", \"lesson\": \"mock\", \"next_strategy\": \"mock\"}",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp6_5_13_21_29_37_45_53_61_69_77_85_93",
+      "agent_type": "reflexion",
+      "gold_answer": "Dead Sea",
+      "predicted_answer": "{\"score\": 1, \"reason\": \"mock\", \"failure_reason\": \"mock\", \"lesson\": \"mock\", \"next_strategy\": \"mock\"}",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp7_6_14_22_30_38_46_54_62_70_78_86_94",
+      "agent_type": "reflexion",
+      "gold_answer": "Romance",
+      "predicted_answer": "{\"score\": 1, \"reason\": \"mock\", \"failure_reason\": \"mock\", \"lesson\": \"mock\", \"next_strategy\": \"mock\"}",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp8_7_15_23_31_39_47_55_63_71_79_87_95",
+      "agent_type": "reflexion",
+      "gold_answer": "Himalayas",
+      "predicted_answer": "{\"score\": 1, \"reason\": \"mock\", \"failure_reason\": \"mock\", \"lesson\": \"mock\", \"next_strategy\": \"mock\"}",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp1_0_8_16_24_32_40_48_56_64_72_80_88_96",
+      "agent_type": "reflexion",
+      "gold_answer": "Oxford University",
+      "predicted_answer": "{\"score\": 1, \"reason\": \"mock\", \"failure_reason\": \"mock\", \"lesson\": \"mock\", \"next_strategy\": \"mock\"}",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp2_1_9_17_25_33_41_49_57_65_73_81_89_97",
+      "agent_type": "reflexion",
+      "gold_answer": "River Thames",
+      "predicted_answer": "{\"score\": 1, \"reason\": \"mock\", \"failure_reason\": \"mock\", \"lesson\": \"mock\", \"next_strategy\": \"mock\"}",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp3_2_10_18_26_34_42_50_58_66_74_82_90_98",
+      "agent_type": "reflexion",
+      "gold_answer": "violin",
+      "predicted_answer": "{\"score\": 1, \"reason\": \"mock\", \"failure_reason\": \"mock\", \"lesson\": \"mock\", \"next_strategy\": \"mock\"}",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp4_3_11_19_27_35_43_51_59_67_75_83_91_99",
+      "agent_type": "reflexion",
+      "gold_answer": "Pacific Ocean",
+      "predicted_answer": "{\"score\": 1, \"reason\": \"mock\", \"failure_reason\": \"mock\", \"lesson\": \"mock\", \"next_strategy\": \"mock\"}",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp5_4_12_20_28_36_44_52_60_68_76_84_92",
+      "agent_type": "reflexion",
+      "gold_answer": "mathematics",
+      "predicted_answer": "{\"score\": 1, \"reason\": \"mock\", \"failure_reason\": \"mock\", \"lesson\": \"mock\", \"next_strategy\": \"mock\"}",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp6_5_13_21_29_37_45_53_61_69_77_85_93",
+      "agent_type": "reflexion",
+      "gold_answer": "Dead Sea",
+      "predicted_answer": "{\"score\": 1, \"reason\": \"mock\", \"failure_reason\": \"mock\", \"lesson\": \"mock\", \"next_strategy\": \"mock\"}",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp7_6_14_22_30_38_46_54_62_70_78_86_94",
+      "agent_type": "reflexion",
+      "gold_answer": "Romance",
+      "predicted_answer": "{\"score\": 1, \"reason\": \"mock\", \"failure_reason\": \"mock\", \"lesson\": \"mock\", \"next_strategy\": \"mock\"}",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp8_7_15_23_31_39_47_55_63_71_79_87_95",
+      "agent_type": "reflexion",
+      "gold_answer": "Himalayas",
+      "predicted_answer": "{\"score\": 1, \"reason\": \"mock\", \"failure_reason\": \"mock\", \"lesson\": \"mock\", \"next_strategy\": \"mock\"}",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp1_0_8_16_24_32_40_48_56_64_72_80_88_96",
+      "agent_type": "reflexion",
+      "gold_answer": "Oxford University",
+      "predicted_answer": "{\"score\": 1, \"reason\": \"mock\", \"failure_reason\": \"mock\", \"lesson\": \"mock\", \"next_strategy\": \"mock\"}",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp2_1_9_17_25_33_41_49_57_65_73_81_89_97",
+      "agent_type": "reflexion",
+      "gold_answer": "River Thames",
+      "predicted_answer": "{\"score\": 1, \"reason\": \"mock\", \"failure_reason\": \"mock\", \"lesson\": \"mock\", \"next_strategy\": \"mock\"}",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp3_2_10_18_26_34_42_50_58_66_74_82_90_98",
+      "agent_type": "reflexion",
+      "gold_answer": "violin",
+      "predicted_answer": "{\"score\": 1, \"reason\": \"mock\", \"failure_reason\": \"mock\", \"lesson\": \"mock\", \"next_strategy\": \"mock\"}",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp4_3_11_19_27_35_43_51_59_67_75_83_91_99",
+      "agent_type": "reflexion",
+      "gold_answer": "Pacific Ocean",
+      "predicted_answer": "{\"score\": 1, \"reason\": \"mock\", \"failure_reason\": \"mock\", \"lesson\": \"mock\", \"next_strategy\": \"mock\"}",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp5_4_12_20_28_36_44_52_60_68_76_84_92",
+      "agent_type": "reflexion",
+      "gold_answer": "mathematics",
+      "predicted_answer": "{\"score\": 1, \"reason\": \"mock\", \"failure_reason\": \"mock\", \"lesson\": \"mock\", \"next_strategy\": \"mock\"}",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp6_5_13_21_29_37_45_53_61_69_77_85_93",
+      "agent_type": "reflexion",
+      "gold_answer": "Dead Sea",
+      "predicted_answer": "{\"score\": 1, \"reason\": \"mock\", \"failure_reason\": \"mock\", \"lesson\": \"mock\", \"next_strategy\": \"mock\"}",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp7_6_14_22_30_38_46_54_62_70_78_86_94",
+      "agent_type": "reflexion",
+      "gold_answer": "Romance",
+      "predicted_answer": "{\"score\": 1, \"reason\": \"mock\", \"failure_reason\": \"mock\", \"lesson\": \"mock\", \"next_strategy\": \"mock\"}",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp8_7_15_23_31_39_47_55_63_71_79_87_95",
+      "agent_type": "reflexion",
+      "gold_answer": "Himalayas",
+      "predicted_answer": "{\"score\": 1, \"reason\": \"mock\", \"failure_reason\": \"mock\", \"lesson\": \"mock\", \"next_strategy\": \"mock\"}",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp1_0_8_16_24_32_40_48_56_64_72_80_88_96",
+      "agent_type": "reflexion",
+      "gold_answer": "Oxford University",
+      "predicted_answer": "{\"score\": 1, \"reason\": \"mock\", \"failure_reason\": \"mock\", \"lesson\": \"mock\", \"next_strategy\": \"mock\"}",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp2_1_9_17_25_33_41_49_57_65_73_81_89_97",
+      "agent_type": "reflexion",
+      "gold_answer": "River Thames",
+      "predicted_answer": "{\"score\": 1, \"reason\": \"mock\", \"failure_reason\": \"mock\", \"lesson\": \"mock\", \"next_strategy\": \"mock\"}",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp3_2_10_18_26_34_42_50_58_66_74_82_90_98",
+      "agent_type": "reflexion",
+      "gold_answer": "violin",
+      "predicted_answer": "{\"score\": 1, \"reason\": \"mock\", \"failure_reason\": \"mock\", \"lesson\": \"mock\", \"next_strategy\": \"mock\"}",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp4_3_11_19_27_35_43_51_59_67_75_83_91_99",
+      "agent_type": "reflexion",
+      "gold_answer": "Pacific Ocean",
+      "predicted_answer": "{\"score\": 1, \"reason\": \"mock\", \"failure_reason\": \"mock\", \"lesson\": \"mock\", \"next_strategy\": \"mock\"}",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp5_4_12_20_28_36_44_52_60_68_76_84_92",
+      "agent_type": "reflexion",
+      "gold_answer": "mathematics",
+      "predicted_answer": "{\"score\": 1, \"reason\": \"mock\", \"failure_reason\": \"mock\", \"lesson\": \"mock\", \"next_strategy\": \"mock\"}",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp6_5_13_21_29_37_45_53_61_69_77_85_93",
+      "agent_type": "reflexion",
+      "gold_answer": "Dead Sea",
+      "predicted_answer": "{\"score\": 1, \"reason\": \"mock\", \"failure_reason\": \"mock\", \"lesson\": \"mock\", \"next_strategy\": \"mock\"}",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp7_6_14_22_30_38_46_54_62_70_78_86_94",
+      "agent_type": "reflexion",
+      "gold_answer": "Romance",
+      "predicted_answer": "{\"score\": 1, \"reason\": \"mock\", \"failure_reason\": \"mock\", \"lesson\": \"mock\", \"next_strategy\": \"mock\"}",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp8_7_15_23_31_39_47_55_63_71_79_87_95",
+      "agent_type": "reflexion",
+      "gold_answer": "Himalayas",
+      "predicted_answer": "{\"score\": 1, \"reason\": \"mock\", \"failure_reason\": \"mock\", \"lesson\": \"mock\", \"next_strategy\": \"mock\"}",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp1_0_8_16_24_32_40_48_56_64_72_80_88_96",
+      "agent_type": "reflexion",
+      "gold_answer": "Oxford University",
+      "predicted_answer": "{\"score\": 1, \"reason\": \"mock\", \"failure_reason\": \"mock\", \"lesson\": \"mock\", \"next_strategy\": \"mock\"}",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp2_1_9_17_25_33_41_49_57_65_73_81_89_97",
+      "agent_type": "reflexion",
+      "gold_answer": "River Thames",
+      "predicted_answer": "{\"score\": 1, \"reason\": \"mock\", \"failure_reason\": \"mock\", \"lesson\": \"mock\", \"next_strategy\": \"mock\"}",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp3_2_10_18_26_34_42_50_58_66_74_82_90_98",
+      "agent_type": "reflexion",
+      "gold_answer": "violin",
+      "predicted_answer": "{\"score\": 1, \"reason\": \"mock\", \"failure_reason\": \"mock\", \"lesson\": \"mock\", \"next_strategy\": \"mock\"}",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp4_3_11_19_27_35_43_51_59_67_75_83_91_99",
+      "agent_type": "reflexion",
+      "gold_answer": "Pacific Ocean",
+      "predicted_answer": "{\"score\": 1, \"reason\": \"mock\", \"failure_reason\": \"mock\", \"lesson\": \"mock\", \"next_strategy\": \"mock\"}",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp5_4_12_20_28_36_44_52_60_68_76_84_92",
+      "agent_type": "reflexion",
+      "gold_answer": "mathematics",
+      "predicted_answer": "{\"score\": 1, \"reason\": \"mock\", \"failure_reason\": \"mock\", \"lesson\": \"mock\", \"next_strategy\": \"mock\"}",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp6_5_13_21_29_37_45_53_61_69_77_85_93",
+      "agent_type": "reflexion",
+      "gold_answer": "Dead Sea",
+      "predicted_answer": "{\"score\": 1, \"reason\": \"mock\", \"failure_reason\": \"mock\", \"lesson\": \"mock\", \"next_strategy\": \"mock\"}",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp7_6_14_22_30_38_46_54_62_70_78_86_94",
+      "agent_type": "reflexion",
+      "gold_answer": "Romance",
+      "predicted_answer": "{\"score\": 1, \"reason\": \"mock\", \"failure_reason\": \"mock\", \"lesson\": \"mock\", \"next_strategy\": \"mock\"}",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp8_7_15_23_31_39_47_55_63_71_79_87_95",
+      "agent_type": "reflexion",
+      "gold_answer": "Himalayas",
+      "predicted_answer": "{\"score\": 1, \"reason\": \"mock\", \"failure_reason\": \"mock\", \"lesson\": \"mock\", \"next_strategy\": \"mock\"}",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp1_0_8_16_24_32_40_48_56_64_72_80_88_96",
+      "agent_type": "reflexion",
+      "gold_answer": "Oxford University",
+      "predicted_answer": "{\"score\": 1, \"reason\": \"mock\", \"failure_reason\": \"mock\", \"lesson\": \"mock\", \"next_strategy\": \"mock\"}",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp2_1_9_17_25_33_41_49_57_65_73_81_89_97",
+      "agent_type": "reflexion",
+      "gold_answer": "River Thames",
+      "predicted_answer": "{\"score\": 1, \"reason\": \"mock\", \"failure_reason\": \"mock\", \"lesson\": \"mock\", \"next_strategy\": \"mock\"}",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp3_2_10_18_26_34_42_50_58_66_74_82_90_98",
+      "agent_type": "reflexion",
+      "gold_answer": "violin",
+      "predicted_answer": "{\"score\": 1, \"reason\": \"mock\", \"failure_reason\": \"mock\", \"lesson\": \"mock\", \"next_strategy\": \"mock\"}",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp4_3_11_19_27_35_43_51_59_67_75_83_91_99",
+      "agent_type": "reflexion",
+      "gold_answer": "Pacific Ocean",
+      "predicted_answer": "{\"score\": 1, \"reason\": \"mock\", \"failure_reason\": \"mock\", \"lesson\": \"mock\", \"next_strategy\": \"mock\"}",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp5_4_12_20_28_36_44_52_60_68_76_84_92",
+      "agent_type": "reflexion",
+      "gold_answer": "mathematics",
+      "predicted_answer": "{\"score\": 1, \"reason\": \"mock\", \"failure_reason\": \"mock\", \"lesson\": \"mock\", \"next_strategy\": \"mock\"}",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp6_5_13_21_29_37_45_53_61_69_77_85_93",
+      "agent_type": "reflexion",
+      "gold_answer": "Dead Sea",
+      "predicted_answer": "{\"score\": 1, \"reason\": \"mock\", \"failure_reason\": \"mock\", \"lesson\": \"mock\", \"next_strategy\": \"mock\"}",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp7_6_14_22_30_38_46_54_62_70_78_86_94",
+      "agent_type": "reflexion",
+      "gold_answer": "Romance",
+      "predicted_answer": "{\"score\": 1, \"reason\": \"mock\", \"failure_reason\": \"mock\", \"lesson\": \"mock\", \"next_strategy\": \"mock\"}",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp8_7_15_23_31_39_47_55_63_71_79_87_95",
+      "agent_type": "reflexion",
+      "gold_answer": "Himalayas",
+      "predicted_answer": "{\"score\": 1, \"reason\": \"mock\", \"failure_reason\": \"mock\", \"lesson\": \"mock\", \"next_strategy\": \"mock\"}",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp1_0_8_16_24_32_40_48_56_64_72_80_88_96",
+      "agent_type": "reflexion",
+      "gold_answer": "Oxford University",
+      "predicted_answer": "{\"score\": 1, \"reason\": \"mock\", \"failure_reason\": \"mock\", \"lesson\": \"mock\", \"next_strategy\": \"mock\"}",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp2_1_9_17_25_33_41_49_57_65_73_81_89_97",
+      "agent_type": "reflexion",
+      "gold_answer": "River Thames",
+      "predicted_answer": "{\"score\": 1, \"reason\": \"mock\", \"failure_reason\": \"mock\", \"lesson\": \"mock\", \"next_strategy\": \"mock\"}",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp3_2_10_18_26_34_42_50_58_66_74_82_90_98",
+      "agent_type": "reflexion",
+      "gold_answer": "violin",
+      "predicted_answer": "{\"score\": 1, \"reason\": \"mock\", \"failure_reason\": \"mock\", \"lesson\": \"mock\", \"next_strategy\": \"mock\"}",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp4_3_11_19_27_35_43_51_59_67_75_83_91_99",
+      "agent_type": "reflexion",
+      "gold_answer": "Pacific Ocean",
+      "predicted_answer": "{\"score\": 1, \"reason\": \"mock\", \"failure_reason\": \"mock\", \"lesson\": \"mock\", \"next_strategy\": \"mock\"}",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    }
+  ],
+  "extensions": [
+    "structured_evaluator",
+    "reflection_memory",
+    "benchmark_report_json",
+    "mock_mode_for_autograding"
+  ],
+  "discussion": "Reflexion helps when the first attempt stops after the first hop or drifts to a wrong second-hop entity. The tradeoff is higher attempts, token cost, and latency. In a real report, students should explain when the reflection memory was useful, which failure modes remained, and whether evaluator quality limited gains."
+}

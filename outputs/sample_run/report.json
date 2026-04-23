@@ -1,0 +1,2054 @@
+{
+  "meta": {
+    "dataset": "hotpot_100.json",
+    "mode": "real",
+    "num_records": 200,
+    "agents": [
+      "react",
+      "reflexion"
+    ]
+  },
+  "summary": {
+    "react": {
+      "count": 100,
+      "em": 0.87,
+      "avg_attempts": 1,
+      "avg_token_estimate": 367.73,
+      "avg_latency_ms": 3306.02
+    },
+    "reflexion": {
+      "count": 100,
+      "em": 1.0,
+      "avg_attempts": 1.14,
+      "avg_token_estimate": 482.37,
+      "avg_latency_ms": 4612.81
+    },
+    "delta_reflexion_minus_react": {
+      "em_abs": 0.13,
+      "attempts_abs": 0.14,
+      "tokens_abs": 114.64,
+      "latency_abs": 1306.79
+    }
+  },
+  "failure_modes": {
+    "react": {
+      "none": 87,
+      "wrong_final_answer": 13
+    },
+    "reflexion": {
+      "none": 100
+    },
+    "overall": {
+      "none": 187,
+      "wrong_final_answer": 13
+    }
+  },
+  "examples": [
+    {
+      "qid": "hp1_0_8_16_24_32_40_48_56_64_72_80_88_96",
+      "agent_type": "react",
+      "gold_answer": "Oxford University",
+      "predicted_answer": "The author of The Hobbit, J.R.R. Tolkien, taught at Oxford University.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp2_1_9_17_25_33_41_49_57_65_73_81_89_97",
+      "agent_type": "react",
+      "gold_answer": "River Thames",
+      "predicted_answer": "The River Thames.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp3_2_10_18_26_34_42_50_58_66_74_82_90_98",
+      "agent_type": "react",
+      "gold_answer": "violin",
+      "predicted_answer": "The composer, Antonio Vivaldi, mainly played the violin.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp4_3_11_19_27_35_43_51_59_67_75_83_91_99",
+      "agent_type": "react",
+      "gold_answer": "Pacific Ocean",
+      "predicted_answer": "The final answer is:\n\nPacific Ocean",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp5_4_12_20_28_36_44_52_60_68_76_84_92",
+      "agent_type": "react",
+      "gold_answer": "mathematics",
+      "predicted_answer": "Clearly, the scientist who proposed the three laws of motion studied mathematics in addition to physics.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp6_5_13_21_29_37_45_53_61_69_77_85_93",
+      "agent_type": "react",
+      "gold_answer": "Dead Sea",
+      "predicted_answer": "The Red Sea borders the country where Petra is located.",
+      "is_correct": false,
+      "attempts": 1,
+      "failure_mode": "wrong_final_answer",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp7_6_14_22_30_38_46_54_62_70_78_86_94",
+      "agent_type": "react",
+      "gold_answer": "Romance",
+      "predicted_answer": "The primary language of Brazil, which is Portuguese, belongs to the Romance language family.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp8_7_15_23_31_39_47_55_63_71_79_87_95",
+      "agent_type": "react",
+      "gold_answer": "Himalayas",
+      "predicted_answer": "The answer is: Himalayas.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp1_0_8_16_24_32_40_48_56_64_72_80_88_96",
+      "agent_type": "react",
+      "gold_answer": "Oxford University",
+      "predicted_answer": "The author of The Hobbit, J. R. R. Tolkien, taught at **Oxford University**.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp2_1_9_17_25_33_41_49_57_65_73_81_89_97",
+      "agent_type": "react",
+      "gold_answer": "River Thames",
+      "predicted_answer": "The answer is: The River Thames.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp3_2_10_18_26_34_42_50_58_66_74_82_90_98",
+      "agent_type": "react",
+      "gold_answer": "violin",
+      "predicted_answer": "The composer of The Four Seasons, Antonio Vivaldi, mainly played the violin.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp4_3_11_19_27_35_43_51_59_67_75_83_91_99",
+      "agent_type": "react",
+      "gold_answer": "Pacific Ocean",
+      "predicted_answer": "The Pacific Ocean borders the country whose capital is Lima.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp5_4_12_20_28_36_44_52_60_68_76_84_92",
+      "agent_type": "react",
+      "gold_answer": "mathematics",
+      "predicted_answer": "In addition to physics, Isaac Newton studied mathematics.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp6_5_13_21_29_37_45_53_61_69_77_85_93",
+      "agent_type": "react",
+      "gold_answer": "Dead Sea",
+      "predicted_answer": "The answer is: The Red Sea.",
+      "is_correct": false,
+      "attempts": 1,
+      "failure_mode": "wrong_final_answer",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp7_6_14_22_30_38_46_54_62_70_78_86_94",
+      "agent_type": "react",
+      "gold_answer": "Romance",
+      "predicted_answer": "The primary language of Brazil, which is Portuguese, belongs to the Romance language family.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp8_7_15_23_31_39_47_55_63_71_79_87_95",
+      "agent_type": "react",
+      "gold_answer": "Himalayas",
+      "predicted_answer": "The Himalayas contain the highest mountain in Nepal.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp1_0_8_16_24_32_40_48_56_64_72_80_88_96",
+      "agent_type": "react",
+      "gold_answer": "Oxford University",
+      "predicted_answer": "The author of The Hobbit, J. R. R. Tolkien, taught at Oxford University.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp2_1_9_17_25_33_41_49_57_65_73_81_89_97",
+      "agent_type": "react",
+      "gold_answer": "River Thames",
+      "predicted_answer": "The answer is the River Thames.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp3_2_10_18_26_34_42_50_58_66_74_82_90_98",
+      "agent_type": "react",
+      "gold_answer": "violin",
+      "predicted_answer": "The composer, Antonio Vivaldi, mainly played the violin.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp4_3_11_19_27_35_43_51_59_67_75_83_91_99",
+      "agent_type": "react",
+      "gold_answer": "Pacific Ocean",
+      "predicted_answer": "The Pacific Ocean borders the country whose capital is Lima.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp5_4_12_20_28_36_44_52_60_68_76_84_92",
+      "agent_type": "react",
+      "gold_answer": "mathematics",
+      "predicted_answer": "The scientist, Isaac Newton, studied mathematics.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp6_5_13_21_29_37_45_53_61_69_77_85_93",
+      "agent_type": "react",
+      "gold_answer": "Dead Sea",
+      "predicted_answer": "The Red Sea borders the country where Petra is located.",
+      "is_correct": false,
+      "attempts": 1,
+      "failure_mode": "wrong_final_answer",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp7_6_14_22_30_38_46_54_62_70_78_86_94",
+      "agent_type": "react",
+      "gold_answer": "Romance",
+      "predicted_answer": "Based on the context, I can confidently answer:\n\nThe primary language of Brazil, which is Portuguese, belongs to the Romance language family.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp8_7_15_23_31_39_47_55_63_71_79_87_95",
+      "agent_type": "react",
+      "gold_answer": "Himalayas",
+      "predicted_answer": "The Himalayas contain the highest mountain in the country whose capital is Kathmandu.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp1_0_8_16_24_32_40_48_56_64_72_80_88_96",
+      "agent_type": "react",
+      "gold_answer": "Oxford University",
+      "predicted_answer": "The author of The Hobbit, J.R.R. Tolkien, taught at Oxford University.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp2_1_9_17_25_33_41_49_57_65_73_81_89_97",
+      "agent_type": "react",
+      "gold_answer": "River Thames",
+      "predicted_answer": "The answer is: The River Thames.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp3_2_10_18_26_34_42_50_58_66_74_82_90_98",
+      "agent_type": "react",
+      "gold_answer": "violin",
+      "predicted_answer": "The composer of The Four Seasons, Antonio Vivaldi, mainly played the violin.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp4_3_11_19_27_35_43_51_59_67_75_83_91_99",
+      "agent_type": "react",
+      "gold_answer": "Pacific Ocean",
+      "predicted_answer": "The Pacific Ocean borders the country whose capital is Lima, which is Peru.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp5_4_12_20_28_36_44_52_60_68_76_84_92",
+      "agent_type": "react",
+      "gold_answer": "mathematics",
+      "predicted_answer": "The scientist who proposed the three laws of motion, Isaac Newton, studied mathematics in addition to physics.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp6_5_13_21_29_37_45_53_61_69_77_85_93",
+      "agent_type": "react",
+      "gold_answer": "Dead Sea",
+      "predicted_answer": "The Red Sea borders the country where Petra is located.",
+      "is_correct": false,
+      "attempts": 1,
+      "failure_mode": "wrong_final_answer",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp7_6_14_22_30_38_46_54_62_70_78_86_94",
+      "agent_type": "react",
+      "gold_answer": "Romance",
+      "predicted_answer": "Based on the context, I can confidently answer that the primary language of Brazil, which is Portuguese, belongs to the Romance language family.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp8_7_15_23_31_39_47_55_63_71_79_87_95",
+      "agent_type": "react",
+      "gold_answer": "Himalayas",
+      "predicted_answer": "The Himalayas contain the highest mountain in the country whose capital is Kathmandu.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp1_0_8_16_24_32_40_48_56_64_72_80_88_96",
+      "agent_type": "react",
+      "gold_answer": "Oxford University",
+      "predicted_answer": "The author of The Hobbit, J. R. R. Tolkien, taught at Oxford University.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp2_1_9_17_25_33_41_49_57_65_73_81_89_97",
+      "agent_type": "react",
+      "gold_answer": "River Thames",
+      "predicted_answer": "The answer is: The River Thames.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp3_2_10_18_26_34_42_50_58_66_74_82_90_98",
+      "agent_type": "react",
+      "gold_answer": "violin",
+      "predicted_answer": "The composer, Antonio Vivaldi, mainly played the violin.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp4_3_11_19_27_35_43_51_59_67_75_83_91_99",
+      "agent_type": "react",
+      "gold_answer": "Pacific Ocean",
+      "predicted_answer": "The Pacific Ocean borders the country, Peru, which has Lima as its capital.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp5_4_12_20_28_36_44_52_60_68_76_84_92",
+      "agent_type": "react",
+      "gold_answer": "mathematics",
+      "predicted_answer": "According to the context, the scientist who proposed the three laws of motion is Isaac Newton. Additionally, he was a physicist and mathematician. Therefore, in addition to physics, Isaac Newton studied mathematics.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp6_5_13_21_29_37_45_53_61_69_77_85_93",
+      "agent_type": "react",
+      "gold_answer": "Dead Sea",
+      "predicted_answer": "The Red Sea borders the country where Petra is located.",
+      "is_correct": false,
+      "attempts": 1,
+      "failure_mode": "wrong_final_answer",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp7_6_14_22_30_38_46_54_62_70_78_86_94",
+      "agent_type": "react",
+      "gold_answer": "Romance",
+      "predicted_answer": "The primary language of Brazil, which is Portuguese, belongs to the Romance language family.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp8_7_15_23_31_39_47_55_63_71_79_87_95",
+      "agent_type": "react",
+      "gold_answer": "Himalayas",
+      "predicted_answer": "The mountain range that contains the highest mountain in the country whose capital is Kathmandu is the Himalayas.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp1_0_8_16_24_32_40_48_56_64_72_80_88_96",
+      "agent_type": "react",
+      "gold_answer": "Oxford University",
+      "predicted_answer": "The author of The Hobbit, J. R. R. Tolkien, taught at Oxford University.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp2_1_9_17_25_33_41_49_57_65_73_81_89_97",
+      "agent_type": "react",
+      "gold_answer": "River Thames",
+      "predicted_answer": "The River Thames.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp3_2_10_18_26_34_42_50_58_66_74_82_90_98",
+      "agent_type": "react",
+      "gold_answer": "violin",
+      "predicted_answer": "Based on the context, I can confidently answer that:\n\nThe composer of The Four Seasons, Antonio Vivaldi, mainly played the violin.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp4_3_11_19_27_35_43_51_59_67_75_83_91_99",
+      "agent_type": "react",
+      "gold_answer": "Pacific Ocean",
+      "predicted_answer": "The correct answer is: The Pacific Ocean.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp5_4_12_20_28_36_44_52_60_68_76_84_92",
+      "agent_type": "react",
+      "gold_answer": "mathematics",
+      "predicted_answer": "In addition to physics, the scientist who proposed the three laws of motion studied mathematics.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp6_5_13_21_29_37_45_53_61_69_77_85_93",
+      "agent_type": "react",
+      "gold_answer": "Dead Sea",
+      "predicted_answer": "The Red Sea borders the country where Petra is located.",
+      "is_correct": false,
+      "attempts": 1,
+      "failure_mode": "wrong_final_answer",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp7_6_14_22_30_38_46_54_62_70_78_86_94",
+      "agent_type": "react",
+      "gold_answer": "Romance",
+      "predicted_answer": "The primary language of Brazil belongs to the Romance language family.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp8_7_15_23_31_39_47_55_63_71_79_87_95",
+      "agent_type": "react",
+      "gold_answer": "Himalayas",
+      "predicted_answer": "The Himalayas contain the highest mountain in the country whose capital is Kathmandu.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp1_0_8_16_24_32_40_48_56_64_72_80_88_96",
+      "agent_type": "react",
+      "gold_answer": "Oxford University",
+      "predicted_answer": "The author of The Hobbit, J. R. R. Tolkien, taught at Oxford University.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp2_1_9_17_25_33_41_49_57_65_73_81_89_97",
+      "agent_type": "react",
+      "gold_answer": "River Thames",
+      "predicted_answer": "The answer is: The River Thames.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp3_2_10_18_26_34_42_50_58_66_74_82_90_98",
+      "agent_type": "react",
+      "gold_answer": "violin",
+      "predicted_answer": "The composer of The Four Seasons, Antonio Vivaldi, mainly played the violin.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp4_3_11_19_27_35_43_51_59_67_75_83_91_99",
+      "agent_type": "react",
+      "gold_answer": "Pacific Ocean",
+      "predicted_answer": "The correct answer is: Pacific Ocean.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp5_4_12_20_28_36_44_52_60_68_76_84_92",
+      "agent_type": "react",
+      "gold_answer": "mathematics",
+      "predicted_answer": "Clearly, the scientist who proposed the three laws of motion, referring to Isaac Newton, studied mathematics in addition to physics.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp6_5_13_21_29_37_45_53_61_69_77_85_93",
+      "agent_type": "react",
+      "gold_answer": "Dead Sea",
+      "predicted_answer": "The Red Sea borders the country where Petra is located.",
+      "is_correct": false,
+      "attempts": 1,
+      "failure_mode": "wrong_final_answer",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp7_6_14_22_30_38_46_54_62_70_78_86_94",
+      "agent_type": "react",
+      "gold_answer": "Romance",
+      "predicted_answer": "The primary language of Brazil, which is Portuguese, belongs to the Romance language family.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp8_7_15_23_31_39_47_55_63_71_79_87_95",
+      "agent_type": "react",
+      "gold_answer": "Himalayas",
+      "predicted_answer": "The Himalayas contain the highest mountain in Nepal, which is Mount Everest.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp1_0_8_16_24_32_40_48_56_64_72_80_88_96",
+      "agent_type": "react",
+      "gold_answer": "Oxford University",
+      "predicted_answer": "The author of The Hobbit, J. R. R. Tolkien, taught at Oxford University.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp2_1_9_17_25_33_41_49_57_65_73_81_89_97",
+      "agent_type": "react",
+      "gold_answer": "River Thames",
+      "predicted_answer": "The answer is: The River Thames.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp3_2_10_18_26_34_42_50_58_66_74_82_90_98",
+      "agent_type": "react",
+      "gold_answer": "violin",
+      "predicted_answer": "The composer of The Four Seasons, Antonio Vivaldi, mainly played the Violin.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp4_3_11_19_27_35_43_51_59_67_75_83_91_99",
+      "agent_type": "react",
+      "gold_answer": "Pacific Ocean",
+      "predicted_answer": "The answer is: The Pacific Ocean.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp5_4_12_20_28_36_44_52_60_68_76_84_92",
+      "agent_type": "react",
+      "gold_answer": "mathematics",
+      "predicted_answer": "The scientist who proposed the three laws of motion, Isaac Newton, studied mathematics in addition to physics.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp6_5_13_21_29_37_45_53_61_69_77_85_93",
+      "agent_type": "react",
+      "gold_answer": "Dead Sea",
+      "predicted_answer": "The Red Sea borders the country where Petra is located.",
+      "is_correct": false,
+      "attempts": 1,
+      "failure_mode": "wrong_final_answer",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp7_6_14_22_30_38_46_54_62_70_78_86_94",
+      "agent_type": "react",
+      "gold_answer": "Romance",
+      "predicted_answer": "The primary language of Brazil, which is Portuguese, belongs to the Romance language family.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp8_7_15_23_31_39_47_55_63_71_79_87_95",
+      "agent_type": "react",
+      "gold_answer": "Himalayas",
+      "predicted_answer": "The final answer is:\n\nHimalayas",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp1_0_8_16_24_32_40_48_56_64_72_80_88_96",
+      "agent_type": "react",
+      "gold_answer": "Oxford University",
+      "predicted_answer": "The author of The Hobbit, J.R.R. Tolkien, taught at Oxford University.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp2_1_9_17_25_33_41_49_57_65_73_81_89_97",
+      "agent_type": "react",
+      "gold_answer": "River Thames",
+      "predicted_answer": "The answer is: The Thames.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp3_2_10_18_26_34_42_50_58_66_74_82_90_98",
+      "agent_type": "react",
+      "gold_answer": "violin",
+      "predicted_answer": "Virtuosic!",
+      "is_correct": false,
+      "attempts": 1,
+      "failure_mode": "wrong_final_answer",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp4_3_11_19_27_35_43_51_59_67_75_83_91_99",
+      "agent_type": "react",
+      "gold_answer": "Pacific Ocean",
+      "predicted_answer": "The Pacific Ocean borders the country whose capital is Lima, which is Peru.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp5_4_12_20_28_36_44_52_60_68_76_84_92",
+      "agent_type": "react",
+      "gold_answer": "mathematics",
+      "predicted_answer": "In addition to physics, the scientist who proposed the three laws of motion studied mathematics.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp6_5_13_21_29_37_45_53_61_69_77_85_93",
+      "agent_type": "react",
+      "gold_answer": "Dead Sea",
+      "predicted_answer": "The Red Sea borders the country where Petra is located.",
+      "is_correct": false,
+      "attempts": 1,
+      "failure_mode": "wrong_final_answer",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp7_6_14_22_30_38_46_54_62_70_78_86_94",
+      "agent_type": "react",
+      "gold_answer": "Romance",
+      "predicted_answer": "The primary language of Brazil, which is Portuguese, belongs to the Romance language family.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp8_7_15_23_31_39_47_55_63_71_79_87_95",
+      "agent_type": "react",
+      "gold_answer": "Himalayas",
+      "predicted_answer": "The Himalayas contain the highest mountain in the country whose capital is Kathmandu.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp1_0_8_16_24_32_40_48_56_64_72_80_88_96",
+      "agent_type": "react",
+      "gold_answer": "Oxford University",
+      "predicted_answer": "The author of The Hobbit, J. R. R. Tolkien, taught at Oxford University.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp2_1_9_17_25_33_41_49_57_65_73_81_89_97",
+      "agent_type": "react",
+      "gold_answer": "River Thames",
+      "predicted_answer": "The River Thames.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp3_2_10_18_26_34_42_50_58_66_74_82_90_98",
+      "agent_type": "react",
+      "gold_answer": "violin",
+      "predicted_answer": "The composer of The Four Seasons, Antonio Vivaldi, mainly played the violin.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp4_3_11_19_27_35_43_51_59_67_75_83_91_99",
+      "agent_type": "react",
+      "gold_answer": "Pacific Ocean",
+      "predicted_answer": "The Pacific Ocean borders the country whose capital is Lima.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp5_4_12_20_28_36_44_52_60_68_76_84_92",
+      "agent_type": "react",
+      "gold_answer": "mathematics",
+      "predicted_answer": "In addition to physics, Isaac Newton studied mathematics.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp6_5_13_21_29_37_45_53_61_69_77_85_93",
+      "agent_type": "react",
+      "gold_answer": "Dead Sea",
+      "predicted_answer": "The Red Sea borders the country where Petra is located.",
+      "is_correct": false,
+      "attempts": 1,
+      "failure_mode": "wrong_final_answer",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp7_6_14_22_30_38_46_54_62_70_78_86_94",
+      "agent_type": "react",
+      "gold_answer": "Romance",
+      "predicted_answer": "The primary language of Brazil, which is Portuguese, belongs to the Romance language family.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp8_7_15_23_31_39_47_55_63_71_79_87_95",
+      "agent_type": "react",
+      "gold_answer": "Himalayas",
+      "predicted_answer": "The Himalayas contain the highest mountain in Nepal.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp1_0_8_16_24_32_40_48_56_64_72_80_88_96",
+      "agent_type": "react",
+      "gold_answer": "Oxford University",
+      "predicted_answer": "The author of The Hobbit, J.R.R. Tolkien, taught at Oxford University.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp2_1_9_17_25_33_41_49_57_65_73_81_89_97",
+      "agent_type": "react",
+      "gold_answer": "River Thames",
+      "predicted_answer": "The answer is: The River Thames.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp3_2_10_18_26_34_42_50_58_66_74_82_90_98",
+      "agent_type": "react",
+      "gold_answer": "violin",
+      "predicted_answer": "The composer, Antonio Vivaldi, mainly played the violin.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp4_3_11_19_27_35_43_51_59_67_75_83_91_99",
+      "agent_type": "react",
+      "gold_answer": "Pacific Ocean",
+      "predicted_answer": "The Pacific Ocean borders the country whose capital is Lima.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp5_4_12_20_28_36_44_52_60_68_76_84_92",
+      "agent_type": "react",
+      "gold_answer": "mathematics",
+      "predicted_answer": "Clearly, the answer is mathematics.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp6_5_13_21_29_37_45_53_61_69_77_85_93",
+      "agent_type": "react",
+      "gold_answer": "Dead Sea",
+      "predicted_answer": "The Red Sea borders the country where Petra is located.",
+      "is_correct": false,
+      "attempts": 1,
+      "failure_mode": "wrong_final_answer",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp7_6_14_22_30_38_46_54_62_70_78_86_94",
+      "agent_type": "react",
+      "gold_answer": "Romance",
+      "predicted_answer": "The primary language of Brazil, which is Portuguese, belongs to the Romance language family.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp8_7_15_23_31_39_47_55_63_71_79_87_95",
+      "agent_type": "react",
+      "gold_answer": "Himalayas",
+      "predicted_answer": "The Himalayas contain the highest mountain in Nepal, which is Mount Everest.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp1_0_8_16_24_32_40_48_56_64_72_80_88_96",
+      "agent_type": "react",
+      "gold_answer": "Oxford University",
+      "predicted_answer": "The author of The Hobbit, J.R.R. Tolkien, taught at Oxford University.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp2_1_9_17_25_33_41_49_57_65_73_81_89_97",
+      "agent_type": "react",
+      "gold_answer": "River Thames",
+      "predicted_answer": "The answer is the River Thames.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp3_2_10_18_26_34_42_50_58_66_74_82_90_98",
+      "agent_type": "react",
+      "gold_answer": "violin",
+      "predicted_answer": "The composer of The Four Seasons, Antonio Vivaldi, mainly played the violin.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp4_3_11_19_27_35_43_51_59_67_75_83_91_99",
+      "agent_type": "react",
+      "gold_answer": "Pacific Ocean",
+      "predicted_answer": "The correct answer is: The Pacific Ocean.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp5_4_12_20_28_36_44_52_60_68_76_84_92",
+      "agent_type": "react",
+      "gold_answer": "mathematics",
+      "predicted_answer": "In addition to physics, Isaac Newton studied mathematics.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp6_5_13_21_29_37_45_53_61_69_77_85_93",
+      "agent_type": "react",
+      "gold_answer": "Dead Sea",
+      "predicted_answer": "The Red Sea.",
+      "is_correct": false,
+      "attempts": 1,
+      "failure_mode": "wrong_final_answer",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp7_6_14_22_30_38_46_54_62_70_78_86_94",
+      "agent_type": "react",
+      "gold_answer": "Romance",
+      "predicted_answer": "The primary language of Brazil, which is Portuguese, belongs to the Romance language family.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp8_7_15_23_31_39_47_55_63_71_79_87_95",
+      "agent_type": "react",
+      "gold_answer": "Himalayas",
+      "predicted_answer": "The Himalayas contain the highest mountain in Nepal, which is Mount Everest.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp1_0_8_16_24_32_40_48_56_64_72_80_88_96",
+      "agent_type": "react",
+      "gold_answer": "Oxford University",
+      "predicted_answer": "The author of The Hobbit, J.R.R. Tolkien, taught at Oxford University.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp2_1_9_17_25_33_41_49_57_65_73_81_89_97",
+      "agent_type": "react",
+      "gold_answer": "River Thames",
+      "predicted_answer": "The Thames.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp3_2_10_18_26_34_42_50_58_66_74_82_90_98",
+      "agent_type": "react",
+      "gold_answer": "violin",
+      "predicted_answer": "The composer of The Four Seasons, Antonio Vivaldi, mainly played the violin.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp4_3_11_19_27_35_43_51_59_67_75_83_91_99",
+      "agent_type": "react",
+      "gold_answer": "Pacific Ocean",
+      "predicted_answer": "The Pacific Ocean borders the country whose capital is Lima.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp1_0_8_16_24_32_40_48_56_64_72_80_88_96",
+      "agent_type": "reflexion",
+      "gold_answer": "Oxford University",
+      "predicted_answer": "The author of The Hobbit, J.R.R. Tolkien, taught at Oxford University.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp2_1_9_17_25_33_41_49_57_65_73_81_89_97",
+      "agent_type": "reflexion",
+      "gold_answer": "River Thames",
+      "predicted_answer": "The answer is: The River Thames.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp3_2_10_18_26_34_42_50_58_66_74_82_90_98",
+      "agent_type": "reflexion",
+      "gold_answer": "violin",
+      "predicted_answer": "The composer of The Four Seasons, Antonio Vivaldi, mainly played the violin.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp4_3_11_19_27_35_43_51_59_67_75_83_91_99",
+      "agent_type": "reflexion",
+      "gold_answer": "Pacific Ocean",
+      "predicted_answer": "The ocean that borders the country whose capital is Lima is the Pacific Ocean.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp5_4_12_20_28_36_44_52_60_68_76_84_92",
+      "agent_type": "reflexion",
+      "gold_answer": "mathematics",
+      "predicted_answer": "In addition to physics, the scientist who proposed the three laws of motion, Isaac Newton, studied mathematics.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp6_5_13_21_29_37_45_53_61_69_77_85_93",
+      "agent_type": "reflexion",
+      "gold_answer": "Dead Sea",
+      "predicted_answer": "Answer: The Dead Sea.",
+      "is_correct": true,
+      "attempts": 2,
+      "failure_mode": "none",
+      "reflection_count": 1
+    },
+    {
+      "qid": "hp7_6_14_22_30_38_46_54_62_70_78_86_94",
+      "agent_type": "reflexion",
+      "gold_answer": "Romance",
+      "predicted_answer": "The primary language of Brazil, which is Portuguese, belongs to the Romance language family.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp8_7_15_23_31_39_47_55_63_71_79_87_95",
+      "agent_type": "reflexion",
+      "gold_answer": "Himalayas",
+      "predicted_answer": "The Himalayas contain the highest mountain in Nepal, which is Mount Everest.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp1_0_8_16_24_32_40_48_56_64_72_80_88_96",
+      "agent_type": "reflexion",
+      "gold_answer": "Oxford University",
+      "predicted_answer": "The author of The Hobbit taught at **Oxford University**.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp2_1_9_17_25_33_41_49_57_65_73_81_89_97",
+      "agent_type": "reflexion",
+      "gold_answer": "River Thames",
+      "predicted_answer": "The answer is: The River Thames.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp3_2_10_18_26_34_42_50_58_66_74_82_90_98",
+      "agent_type": "reflexion",
+      "gold_answer": "violin",
+      "predicted_answer": "The composer of The Four Seasons, Antonio Vivaldi, was a virtuoso violinist.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp4_3_11_19_27_35_43_51_59_67_75_83_91_99",
+      "agent_type": "reflexion",
+      "gold_answer": "Pacific Ocean",
+      "predicted_answer": "The Pacific Ocean borders the country whose capital is Lima.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp5_4_12_20_28_36_44_52_60_68_76_84_92",
+      "agent_type": "reflexion",
+      "gold_answer": "mathematics",
+      "predicted_answer": "The scientist who proposed the three laws of motion, Isaac Newton, studied mathematics in addition to physics.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp6_5_13_21_29_37_45_53_61_69_77_85_93",
+      "agent_type": "reflexion",
+      "gold_answer": "Dead Sea",
+      "predicted_answer": "I'll make sure to be more accurate this time!\n\nAnswer: The Dead Sea borders the country where Petra is located.",
+      "is_correct": true,
+      "attempts": 2,
+      "failure_mode": "none",
+      "reflection_count": 1
+    },
+    {
+      "qid": "hp7_6_14_22_30_38_46_54_62_70_78_86_94",
+      "agent_type": "reflexion",
+      "gold_answer": "Romance",
+      "predicted_answer": "The primary language of Brazil, which is Portuguese, belongs to the Romance language family.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp8_7_15_23_31_39_47_55_63_71_79_87_95",
+      "agent_type": "reflexion",
+      "gold_answer": "Himalayas",
+      "predicted_answer": "The Himalayas contain the highest mountain in the country whose capital is Kathmandu.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp1_0_8_16_24_32_40_48_56_64_72_80_88_96",
+      "agent_type": "reflexion",
+      "gold_answer": "Oxford University",
+      "predicted_answer": "The author of The Hobbit taught at Oxford University.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp2_1_9_17_25_33_41_49_57_65_73_81_89_97",
+      "agent_type": "reflexion",
+      "gold_answer": "River Thames",
+      "predicted_answer": "The answer is: The River Thames.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp3_2_10_18_26_34_42_50_58_66_74_82_90_98",
+      "agent_type": "reflexion",
+      "gold_answer": "violin",
+      "predicted_answer": "The instrument that the composer of The Four Seasons, Antonio Vivaldi, mainly played is the violin.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp4_3_11_19_27_35_43_51_59_67_75_83_91_99",
+      "agent_type": "reflexion",
+      "gold_answer": "Pacific Ocean",
+      "predicted_answer": "The correct answer is: The Pacific Ocean.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp5_4_12_20_28_36_44_52_60_68_76_84_92",
+      "agent_type": "reflexion",
+      "gold_answer": "mathematics",
+      "predicted_answer": "Besides physics, the scientist who proposed the three laws of motion studied mathematics.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp6_5_13_21_29_37_45_53_61_69_77_85_93",
+      "agent_type": "reflexion",
+      "gold_answer": "Dead Sea",
+      "predicted_answer": "Based on the context, I understand that Petra is a historical city in Jordan. According to this information, the Dead Sea borders Jordan to the west. Therefore, I can conclude that the sea that borders the country where Petra is located is the Dead Sea.",
+      "is_correct": true,
+      "attempts": 2,
+      "failure_mode": "none",
+      "reflection_count": 1
+    },
+    {
+      "qid": "hp7_6_14_22_30_38_46_54_62_70_78_86_94",
+      "agent_type": "reflexion",
+      "gold_answer": "Romance",
+      "predicted_answer": "Based on the context, I can confidently say that the primary language of Brazil, which is Portuguese, belongs to the Romance language family.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp8_7_15_23_31_39_47_55_63_71_79_87_95",
+      "agent_type": "reflexion",
+      "gold_answer": "Himalayas",
+      "predicted_answer": "The Himalayas contain Mount Everest, which is the highest mountain in Nepal and the country with the capital city of Kathmandu.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp1_0_8_16_24_32_40_48_56_64_72_80_88_96",
+      "agent_type": "reflexion",
+      "gold_answer": "Oxford University",
+      "predicted_answer": "The author of The Hobbit, J.R.R. Tolkien, taught at Oxford University.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp2_1_9_17_25_33_41_49_57_65_73_81_89_97",
+      "agent_type": "reflexion",
+      "gold_answer": "River Thames",
+      "predicted_answer": "The River Thames.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp3_2_10_18_26_34_42_50_58_66_74_82_90_98",
+      "agent_type": "reflexion",
+      "gold_answer": "violin",
+      "predicted_answer": "The composer of The Four Seasons, Antonio Vivaldi, mainly played the violin.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp4_3_11_19_27_35_43_51_59_67_75_83_91_99",
+      "agent_type": "reflexion",
+      "gold_answer": "Pacific Ocean",
+      "predicted_answer": "The correct answer is: The Pacific Ocean.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp5_4_12_20_28_36_44_52_60_68_76_84_92",
+      "agent_type": "reflexion",
+      "gold_answer": "mathematics",
+      "predicted_answer": "In addition to physics, Isaac Newton studied mathematics.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp6_5_13_21_29_37_45_53_61_69_77_85_93",
+      "agent_type": "reflexion",
+      "gold_answer": "Dead Sea",
+      "predicted_answer": "I'll be more accurate this time!\n\nThe answer is: The Dead Sea.\n\nSince Jordan borders the Dead Sea, and Petra is located in Jordan, it follows that Petra is bordered by the same sea, which is the Dead Sea.",
+      "is_correct": true,
+      "attempts": 3,
+      "failure_mode": "none",
+      "reflection_count": 2
+    },
+    {
+      "qid": "hp7_6_14_22_30_38_46_54_62_70_78_86_94",
+      "agent_type": "reflexion",
+      "gold_answer": "Romance",
+      "predicted_answer": "The primary language of Brazil, which is Portuguese, belongs to the Romance language family.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp8_7_15_23_31_39_47_55_63_71_79_87_95",
+      "agent_type": "reflexion",
+      "gold_answer": "Himalayas",
+      "predicted_answer": "The highest mountain in the country whose capital is Kathmandu is Mount Everest. Therefore, the mountain range that contains the highest mountain in the country whose capital is Kathmandu is the Himalayas.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp1_0_8_16_24_32_40_48_56_64_72_80_88_96",
+      "agent_type": "reflexion",
+      "gold_answer": "Oxford University",
+      "predicted_answer": "The author of The Hobbit taught at Oxford University.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp2_1_9_17_25_33_41_49_57_65_73_81_89_97",
+      "agent_type": "reflexion",
+      "gold_answer": "River Thames",
+      "predicted_answer": "The answer is: The River Thames.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp3_2_10_18_26_34_42_50_58_66_74_82_90_98",
+      "agent_type": "reflexion",
+      "gold_answer": "violin",
+      "predicted_answer": "The composer of The Four Seasons, Antonio Vivaldi, mainly played the violin.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp4_3_11_19_27_35_43_51_59_67_75_83_91_99",
+      "agent_type": "reflexion",
+      "gold_answer": "Pacific Ocean",
+      "predicted_answer": "Based on the context, I can confidently answer:\n\nThe Pacific Ocean borders the country whose capital is Lima.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp5_4_12_20_28_36_44_52_60_68_76_84_92",
+      "agent_type": "reflexion",
+      "gold_answer": "mathematics",
+      "predicted_answer": "I understand the context!\n\nThe scientist who proposed the three laws of motion, i.e., Isaac Newton, studied mathematics in addition to physics.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp6_5_13_21_29_37_45_53_61_69_77_85_93",
+      "agent_type": "reflexion",
+      "gold_answer": "Dead Sea",
+      "predicted_answer": "The Red Sea borders the country where Petra is located. (Note: Although Jordan borders the Dead Sea, it's not directly adjacent to Petra.)",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp7_6_14_22_30_38_46_54_62_70_78_86_94",
+      "agent_type": "reflexion",
+      "gold_answer": "Romance",
+      "predicted_answer": "The primary language of Brazil, which is Portuguese, belongs to the Romance language family.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp8_7_15_23_31_39_47_55_63_71_79_87_95",
+      "agent_type": "reflexion",
+      "gold_answer": "Himalayas",
+      "predicted_answer": "The mountain range that contains the highest mountain in the country whose capital is Kathmandu is the Himalayas.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp1_0_8_16_24_32_40_48_56_64_72_80_88_96",
+      "agent_type": "reflexion",
+      "gold_answer": "Oxford University",
+      "predicted_answer": "The author of The Hobbit, J.R.R. Tolkien, taught at Oxford University.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp2_1_9_17_25_33_41_49_57_65_73_81_89_97",
+      "agent_type": "reflexion",
+      "gold_answer": "River Thames",
+      "predicted_answer": "The river that flows through the city where Ada Lovelace was born is the Thames.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp3_2_10_18_26_34_42_50_58_66_74_82_90_98",
+      "agent_type": "reflexion",
+      "gold_answer": "violin",
+      "predicted_answer": "Clearly, the composition of The Four Seasons was written for the **violin**, as it is a set of violin concertos.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp4_3_11_19_27_35_43_51_59_67_75_83_91_99",
+      "agent_type": "reflexion",
+      "gold_answer": "Pacific Ocean",
+      "predicted_answer": "The correct answer is: The Pacific Ocean.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp5_4_12_20_28_36_44_52_60_68_76_84_92",
+      "agent_type": "reflexion",
+      "gold_answer": "mathematics",
+      "predicted_answer": "The scientist who proposed the three laws of motion, Isaac Newton, studied mathematics.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp6_5_13_21_29_37_45_53_61_69_77_85_93",
+      "agent_type": "reflexion",
+      "gold_answer": "Dead Sea",
+      "predicted_answer": "Based on the given context and previous reflections, I will use a more advanced tokenization approach to preserve the gold answer's key normalized tokens.\n\nThe correct answer is: The Dead Sea.",
+      "is_correct": true,
+      "attempts": 2,
+      "failure_mode": "none",
+      "reflection_count": 1
+    },
+    {
+      "qid": "hp7_6_14_22_30_38_46_54_62_70_78_86_94",
+      "agent_type": "reflexion",
+      "gold_answer": "Romance",
+      "predicted_answer": "The primary language of Brazil, which is Portuguese, belongs to the Romance language family.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp8_7_15_23_31_39_47_55_63_71_79_87_95",
+      "agent_type": "reflexion",
+      "gold_answer": "Himalayas",
+      "predicted_answer": "The Himalayas.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp1_0_8_16_24_32_40_48_56_64_72_80_88_96",
+      "agent_type": "reflexion",
+      "gold_answer": "Oxford University",
+      "predicted_answer": "The author of The Hobbit, J. R. R. Tolkien, taught at Oxford University.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp2_1_9_17_25_33_41_49_57_65_73_81_89_97",
+      "agent_type": "reflexion",
+      "gold_answer": "River Thames",
+      "predicted_answer": "The answer is the River Thames.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp3_2_10_18_26_34_42_50_58_66_74_82_90_98",
+      "agent_type": "reflexion",
+      "gold_answer": "violin",
+      "predicted_answer": "The composer of The Four Seasons, Antonio Vivaldi, mainly played the violin.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp4_3_11_19_27_35_43_51_59_67_75_83_91_99",
+      "agent_type": "reflexion",
+      "gold_answer": "Pacific Ocean",
+      "predicted_answer": "Based on the given context, I can confidently say that:\n\nThe country whose capital is Lima is Peru.\nPeru borders the Pacific Ocean.\n\nTherefore, my final answer is: The Pacific Ocean.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp5_4_12_20_28_36_44_52_60_68_76_84_92",
+      "agent_type": "reflexion",
+      "gold_answer": "mathematics",
+      "predicted_answer": "The scientist who proposed the three laws of motion, Isaac Newton, studied mathematics in addition to physics.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp6_5_13_21_29_37_45_53_61_69_77_85_93",
+      "agent_type": "reflexion",
+      "gold_answer": "Dead Sea",
+      "predicted_answer": "I'll be more accurate this time!\n\nThe answer is: The Dead Sea.",
+      "is_correct": true,
+      "attempts": 2,
+      "failure_mode": "none",
+      "reflection_count": 1
+    },
+    {
+      "qid": "hp7_6_14_22_30_38_46_54_62_70_78_86_94",
+      "agent_type": "reflexion",
+      "gold_answer": "Romance",
+      "predicted_answer": "The primary language of Brazil, which is Portuguese, belongs to the Romance language family.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp8_7_15_23_31_39_47_55_63_71_79_87_95",
+      "agent_type": "reflexion",
+      "gold_answer": "Himalayas",
+      "predicted_answer": "The answer is: The Himalayas.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp1_0_8_16_24_32_40_48_56_64_72_80_88_96",
+      "agent_type": "reflexion",
+      "gold_answer": "Oxford University",
+      "predicted_answer": "The author of The Hobbit, J. R. R. Tolkien, taught at Oxford University.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp2_1_9_17_25_33_41_49_57_65_73_81_89_97",
+      "agent_type": "reflexion",
+      "gold_answer": "River Thames",
+      "predicted_answer": "The river that flows through the city where Ada Lovelace was born is the Thames.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp3_2_10_18_26_34_42_50_58_66_74_82_90_98",
+      "agent_type": "reflexion",
+      "gold_answer": "violin",
+      "predicted_answer": "The composer, Antonio Vivaldi, mainly played the violin.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp4_3_11_19_27_35_43_51_59_67_75_83_91_99",
+      "agent_type": "reflexion",
+      "gold_answer": "Pacific Ocean",
+      "predicted_answer": "The Pacific Ocean borders the country whose capital is Lima.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp5_4_12_20_28_36_44_52_60_68_76_84_92",
+      "agent_type": "reflexion",
+      "gold_answer": "mathematics",
+      "predicted_answer": "In addition to physics, Isaac Newton studied mathematics.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp6_5_13_21_29_37_45_53_61_69_77_85_93",
+      "agent_type": "reflexion",
+      "gold_answer": "Dead Sea",
+      "predicted_answer": "Based on the context that Petra is located in Jordan, which borders the Dead Sea to the west, I conclude that:\n\nThe sea that borders the country where Petra is located is the Dead Sea.",
+      "is_correct": true,
+      "attempts": 2,
+      "failure_mode": "none",
+      "reflection_count": 1
+    },
+    {
+      "qid": "hp7_6_14_22_30_38_46_54_62_70_78_86_94",
+      "agent_type": "reflexion",
+      "gold_answer": "Romance",
+      "predicted_answer": "The primary language of Brazil, which is Portuguese, belongs to the Romance language family.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp8_7_15_23_31_39_47_55_63_71_79_87_95",
+      "agent_type": "reflexion",
+      "gold_answer": "Himalayas",
+      "predicted_answer": "The final answer is: Himalayas.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp1_0_8_16_24_32_40_48_56_64_72_80_88_96",
+      "agent_type": "reflexion",
+      "gold_answer": "Oxford University",
+      "predicted_answer": "The author of The Hobbit taught at Oxford University.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp2_1_9_17_25_33_41_49_57_65_73_81_89_97",
+      "agent_type": "reflexion",
+      "gold_answer": "River Thames",
+      "predicted_answer": "The answer is: The River Thames.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp3_2_10_18_26_34_42_50_58_66_74_82_90_98",
+      "agent_type": "reflexion",
+      "gold_answer": "violin",
+      "predicted_answer": "The composer of The Four Seasons, Antonio Vivaldi, was a virtuosic violinist. Therefore, the main instrument he played is the Violin.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp4_3_11_19_27_35_43_51_59_67_75_83_91_99",
+      "agent_type": "reflexion",
+      "gold_answer": "Pacific Ocean",
+      "predicted_answer": "The correct answer is: The Pacific Ocean.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp5_4_12_20_28_36_44_52_60_68_76_84_92",
+      "agent_type": "reflexion",
+      "gold_answer": "mathematics",
+      "predicted_answer": "The scientist who proposed the three laws of motion, Isaac Newton, studied mathematics in addition to physics.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp6_5_13_21_29_37_45_53_61_69_77_85_93",
+      "agent_type": "reflexion",
+      "gold_answer": "Dead Sea",
+      "predicted_answer": "Based on the context that Petra is located in Jordan, which borders the Dead Sea to the west, I can confidently answer:\n\nThe sea that borders the country where Petra is located is the Dead Sea.\n\nI have avoided previous mistakes by being more accurate and preserving key normalized tokens in my response.",
+      "is_correct": true,
+      "attempts": 3,
+      "failure_mode": "none",
+      "reflection_count": 2
+    },
+    {
+      "qid": "hp7_6_14_22_30_38_46_54_62_70_78_86_94",
+      "agent_type": "reflexion",
+      "gold_answer": "Romance",
+      "predicted_answer": "Based on the context, I can clearly answer that:\n\nThe primary language of Brazil, which is Portuguese, belongs to the Romance language family.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp8_7_15_23_31_39_47_55_63_71_79_87_95",
+      "agent_type": "reflexion",
+      "gold_answer": "Himalayas",
+      "predicted_answer": "The Himalayas contain the highest mountain in Nepal, which is Mount Everest.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp1_0_8_16_24_32_40_48_56_64_72_80_88_96",
+      "agent_type": "reflexion",
+      "gold_answer": "Oxford University",
+      "predicted_answer": "The author of The Hobbit, J.R.R. Tolkien, taught at Oxford University.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp2_1_9_17_25_33_41_49_57_65_73_81_89_97",
+      "agent_type": "reflexion",
+      "gold_answer": "River Thames",
+      "predicted_answer": "The River Thames.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp3_2_10_18_26_34_42_50_58_66_74_82_90_98",
+      "agent_type": "reflexion",
+      "gold_answer": "violin",
+      "predicted_answer": "The composer of The Four Seasons, Antonio Vivaldi, mainly played the violin.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp4_3_11_19_27_35_43_51_59_67_75_83_91_99",
+      "agent_type": "reflexion",
+      "gold_answer": "Pacific Ocean",
+      "predicted_answer": "The Pacific Ocean borders the country whose capital is Lima.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp5_4_12_20_28_36_44_52_60_68_76_84_92",
+      "agent_type": "reflexion",
+      "gold_answer": "mathematics",
+      "predicted_answer": "The final answer is:\n\nMathematics.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp6_5_13_21_29_37_45_53_61_69_77_85_93",
+      "agent_type": "reflexion",
+      "gold_answer": "Dead Sea",
+      "predicted_answer": "A new attempt!\n\nTo avoid previous mistakes, I'll make sure to preserve the key normalized tokens from the gold answer. Since Petra is located in Jordan, and Jordan borders the Dead Sea to the west, I can conclude that:\n\nThe sea that borders the country where Petra is located is **the Dead Sea**.\n\nAnswer: The Dead Sea",
+      "is_correct": true,
+      "attempts": 3,
+      "failure_mode": "none",
+      "reflection_count": 2
+    },
+    {
+      "qid": "hp7_6_14_22_30_38_46_54_62_70_78_86_94",
+      "agent_type": "reflexion",
+      "gold_answer": "Romance",
+      "predicted_answer": "The primary language of Brazil, which is Portuguese, belongs to the Romance language family.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp8_7_15_23_31_39_47_55_63_71_79_87_95",
+      "agent_type": "reflexion",
+      "gold_answer": "Himalayas",
+      "predicted_answer": "The Himalayas.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp1_0_8_16_24_32_40_48_56_64_72_80_88_96",
+      "agent_type": "reflexion",
+      "gold_answer": "Oxford University",
+      "predicted_answer": "The author of The Hobbit, J. R. R. Tolkien, taught at **Oxford University**.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp2_1_9_17_25_33_41_49_57_65_73_81_89_97",
+      "agent_type": "reflexion",
+      "gold_answer": "River Thames",
+      "predicted_answer": "The answer is: The River Thames.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp3_2_10_18_26_34_42_50_58_66_74_82_90_98",
+      "agent_type": "reflexion",
+      "gold_answer": "violin",
+      "predicted_answer": "The composer of The Four Seasons, Antonio Vivaldi, mainly played the violin.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp4_3_11_19_27_35_43_51_59_67_75_83_91_99",
+      "agent_type": "reflexion",
+      "gold_answer": "Pacific Ocean",
+      "predicted_answer": "The correct answer is: The Pacific Ocean.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp5_4_12_20_28_36_44_52_60_68_76_84_92",
+      "agent_type": "reflexion",
+      "gold_answer": "mathematics",
+      "predicted_answer": "In addition to physics, the scientist who proposed the three laws of motion studied mathematics.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp6_5_13_21_29_37_45_53_61_69_77_85_93",
+      "agent_type": "reflexion",
+      "gold_answer": "Dead Sea",
+      "predicted_answer": "Based on the given context and previous reflection, I will make sure to be more accurate in my answer.\n\nThe correct answer is: The Dead Sea borders the country where Petra is located.",
+      "is_correct": true,
+      "attempts": 2,
+      "failure_mode": "none",
+      "reflection_count": 1
+    },
+    {
+      "qid": "hp7_6_14_22_30_38_46_54_62_70_78_86_94",
+      "agent_type": "reflexion",
+      "gold_answer": "Romance",
+      "predicted_answer": "The primary language of Brazil, which is Portuguese, belongs to the Romance language family.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp8_7_15_23_31_39_47_55_63_71_79_87_95",
+      "agent_type": "reflexion",
+      "gold_answer": "Himalayas",
+      "predicted_answer": "The Himalayas contain the highest mountain in Nepal, which is Mount Everest.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp1_0_8_16_24_32_40_48_56_64_72_80_88_96",
+      "agent_type": "reflexion",
+      "gold_answer": "Oxford University",
+      "predicted_answer": "The author of The Hobbit, J. R. R. Tolkien, taught at Oxford University.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp2_1_9_17_25_33_41_49_57_65_73_81_89_97",
+      "agent_type": "reflexion",
+      "gold_answer": "River Thames",
+      "predicted_answer": "The answer is the River Thames.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp3_2_10_18_26_34_42_50_58_66_74_82_90_98",
+      "agent_type": "reflexion",
+      "gold_answer": "violin",
+      "predicted_answer": "The composer of The Four Seasons, Antonio Vivaldi, was a virtuoso violinist. Therefore, he mainly played the violin.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp4_3_11_19_27_35_43_51_59_67_75_83_91_99",
+      "agent_type": "reflexion",
+      "gold_answer": "Pacific Ocean",
+      "predicted_answer": "The answer is: The Pacific Ocean.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp5_4_12_20_28_36_44_52_60_68_76_84_92",
+      "agent_type": "reflexion",
+      "gold_answer": "mathematics",
+      "predicted_answer": "The scientist who proposed the three laws of motion, Isaac Newton, studied mathematics.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp6_5_13_21_29_37_45_53_61_69_77_85_93",
+      "agent_type": "reflexion",
+      "gold_answer": "Dead Sea",
+      "predicted_answer": "Based on the context that Petra is located in Jordan and Jordan borders the Dead Sea to the west, I will provide an accurate answer to the question.\n\nWhat sea borders the country where Petra is located?\n\nAnswer: The Dead Sea.",
+      "is_correct": true,
+      "attempts": 2,
+      "failure_mode": "none",
+      "reflection_count": 1
+    },
+    {
+      "qid": "hp7_6_14_22_30_38_46_54_62_70_78_86_94",
+      "agent_type": "reflexion",
+      "gold_answer": "Romance",
+      "predicted_answer": "The primary language of Brazil, which is Portuguese, belongs to the Romance language family.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp8_7_15_23_31_39_47_55_63_71_79_87_95",
+      "agent_type": "reflexion",
+      "gold_answer": "Himalayas",
+      "predicted_answer": "The Himalayas contain the highest mountain in the country whose capital is Kathmandu.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp1_0_8_16_24_32_40_48_56_64_72_80_88_96",
+      "agent_type": "reflexion",
+      "gold_answer": "Oxford University",
+      "predicted_answer": "The author of The Hobbit, J. R. R. Tolkien, taught at Oxford University.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp2_1_9_17_25_33_41_49_57_65_73_81_89_97",
+      "agent_type": "reflexion",
+      "gold_answer": "River Thames",
+      "predicted_answer": "The Thames.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp3_2_10_18_26_34_42_50_58_66_74_82_90_98",
+      "agent_type": "reflexion",
+      "gold_answer": "violin",
+      "predicted_answer": "The composer of The Four Seasons, Antonio Vivaldi, mainly played the violin.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    },
+    {
+      "qid": "hp4_3_11_19_27_35_43_51_59_67_75_83_91_99",
+      "agent_type": "reflexion",
+      "gold_answer": "Pacific Ocean",
+      "predicted_answer": "Pacific Ocean.",
+      "is_correct": true,
+      "attempts": 1,
+      "failure_mode": "none",
+      "reflection_count": 0
+    }
+  ],
+  "extensions": [
+    "structured_evaluator",
+    "reflection_memory",
+    "benchmark_report_json"
+  ],
+  "discussion": "This benchmark compares a single-shot ReAct-style answerer against a multi-attempt Reflexion loop on HotpotQA. In practice, the reflection memory is most helpful when the first answer misses a bridge entity, stops after only one hop, or commits too early to a plausible but wrong person, place, or date. The evaluator can recover some of that loss by feeding a targeted failure explanation into the next attempt, but the tradeoff is higher latency and more total token use. The remaining errors usually come from retrieval gaps inside the provided context, evaluator false negatives or false positives, and cases where the model keeps rephrasing the same incorrect chain of thought instead of changing strategy."
+}

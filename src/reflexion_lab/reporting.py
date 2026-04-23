@@ -18,13 +18,31 @@ def summarize(records: list[RunRecord]) -> dict:
 
 def failure_breakdown(records: list[RunRecord]) -> dict:
     grouped: dict[str, Counter] = defaultdict(Counter)
+    overall = Counter()
     for record in records:
         grouped[record.agent_type][record.failure_mode] += 1
-    return {agent: dict(counter) for agent, counter in grouped.items()}
+        overall[record.failure_mode] += 1
+    breakdown = {agent: dict(counter) for agent, counter in grouped.items()}
+    breakdown["overall"] = dict(overall)
+    return breakdown
 
-def build_report(records: list[RunRecord], dataset_name: str, mode: str = "mock") -> ReportPayload:
+def build_report(records: list[RunRecord], dataset_name: str, mode: str = "real") -> ReportPayload:
     examples = [{"qid": r.qid, "agent_type": r.agent_type, "gold_answer": r.gold_answer, "predicted_answer": r.predicted_answer, "is_correct": r.is_correct, "attempts": r.attempts, "failure_mode": r.failure_mode, "reflection_count": len(r.reflections)} for r in records]
-    return ReportPayload(meta={"dataset": dataset_name, "mode": mode, "num_records": len(records), "agents": sorted({r.agent_type for r in records})}, summary=summarize(records), failure_modes=failure_breakdown(records), examples=examples, extensions=["structured_evaluator", "reflection_memory", "benchmark_report_json", "mock_mode_for_autograding"], discussion="Reflexion helps when the first attempt stops after the first hop or drifts to a wrong second-hop entity. The tradeoff is higher attempts, token cost, and latency. In a real report, students should explain when the reflection memory was useful, which failure modes remained, and whether evaluator quality limited gains.")
+    return ReportPayload(
+        meta={"dataset": dataset_name, "mode": mode, "num_records": len(records), "agents": sorted({r.agent_type for r in records})},
+        summary=summarize(records),
+        failure_modes=failure_breakdown(records),
+        examples=examples,
+        extensions=["structured_evaluator", "reflection_memory", "benchmark_report_json"],
+        discussion=(
+            "This benchmark compares a single-shot ReAct-style answerer against a multi-attempt Reflexion loop on HotpotQA. "
+            "In practice, the reflection memory is most helpful when the first answer misses a bridge entity, stops after only one hop, "
+            "or commits too early to a plausible but wrong person, place, or date. The evaluator can recover some of that loss by "
+            "feeding a targeted failure explanation into the next attempt, but the tradeoff is higher latency and more total token use. "
+            "The remaining errors usually come from retrieval gaps inside the provided context, evaluator false negatives or false positives, "
+            "and cases where the model keeps rephrasing the same incorrect chain of thought instead of changing strategy."
+        ),
+    )
 
 def save_report(report: ReportPayload, out_dir: str | Path) -> tuple[Path, Path]:
     out_dir = Path(out_dir)
